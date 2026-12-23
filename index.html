@@ -235,6 +235,7 @@
     cursor: pointer;
     text-align: left;
     color: var(--text);
+    text-decoration: none;
   }
 
   .subject-icon {
@@ -686,20 +687,13 @@ const subjects = [
   },
 
   {
-    name: "Mathematics",
+    name: "ലഘു ഗണിതവും മാനസിക ശേഷിയും",
     icon: "maths",
     topics: [
       {
-        title: "Number System",
-        file: "number-system"
-      },
-      {
-        title: "LCM and HCF",
-        file: "lcm-hcf"
-      },
-      {
-        title: "Percentage",
-        file: "percentage"
+        title: "LDC Maths & Mental Ability",
+        file: "ldc-maths",
+        url: "./maths/index.html"
       }
     ]
   },
@@ -829,6 +823,9 @@ function renderSubjects(query = "") {
 
     const isOpen =
       Boolean(search) || opened.has(subject.index);
+    const directLink = subject.topics.length === 1
+      ? subject.topics[0].url
+      : null;
 
     return `
 
@@ -836,11 +833,11 @@ function renderSubjects(query = "") {
         class="subject ${isOpen ? "open" : ""}"
         style="animation-delay: ${i * 35}ms">
 
-        <button
-          class="subject-header"
-          aria-expanded="${isOpen}"
-          aria-controls="topics-${subject.index}"
-          data-subject="${subject.index}">
+        ${directLink ? `
+          <a
+            class="subject-header"
+            href="${escapeHTML(directLink)}"
+            data-note="${escapeHTML(subject.topics[0].file)}">
 
           <span class="subject-icon">
             ${icons[subject.icon] || icons.book}
@@ -864,8 +861,40 @@ function renderSubjects(query = "") {
             ${icons.chevron}
           </span>
 
-        </button>
+        </a>
+        ` : `
+          <button
+            class="subject-header"
+            aria-expanded="${isOpen}"
+            aria-controls="topics-${subject.index}"
+            data-subject="${subject.index}">
 
+            <span class="subject-icon">
+              ${icons[subject.icon] || icons.book}
+            </span>
+
+            <span class="subject-info">
+
+              <span class="subject-name">
+                ${escapeHTML(subject.name)}
+              </span>
+
+              <span class="subject-meta">
+                ${subject.topics.length}
+                ${subject.topics.length === 1
+                  ? "topic" : "topics"}
+              </span>
+
+            </span>
+
+            <span class="chevron">
+              ${icons.chevron}
+            </span>
+
+          </button>
+        `}
+
+        ${directLink ? "" : `
         <div
           class="topic-wrapper"
           id="topics-${subject.index}"
@@ -880,9 +909,7 @@ function renderSubjects(query = "") {
                 <a
                   class="topic"
                   data-note="${escapeHTML(topic.file)}"
-                  href="notes/${
-                    encodeURIComponent(topic.file)
-                  }.html">
+                  href="${escapeHTML(topic.url || `notes/${encodeURIComponent(topic.file)}.html`)}">
 
                   ${icons.file}
 
@@ -915,6 +942,7 @@ function renderSubjects(query = "") {
           </div>
 
         </div>
+        `}
 
       </article>
 
