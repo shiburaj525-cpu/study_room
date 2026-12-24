@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f9fb">
+<title>യൂറോപ്യന്മാരുടെ വരവ് — Studyroom</title>
+<style>
+:root{--bg:#f8f9fb;--surface:#fff;--text:#20232b;--muted:#626b76;--border:#e5e7eb;--accent:#365d4c;--accent-light:#edf2ee;--gold:#f9f3d9;--warn:#795119;--bad:#a63b35;--good:#27724f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.85 Inter,"Noto Sans Malayalam","Nirmala UI","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button,select,input{font:inherit}button,select{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #83a690;outline-offset:3px}
+header{position:sticky;top:0;background:#ffffffee;backdrop-filter:blur(12px);border-bottom:1px solid var(--border);z-index:20}.nav{max-width:1160px;margin:auto;height:64px;padding:0 28px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--text);letter-spacing:-.5px;font-size:17px}.logo{width:32px;height:32px;background:var(--accent);color:white;border-radius:8px;display:grid;place-items:center}.nav-link{font-size:13px;font-weight:600}.wrap{max-width:1160px;margin:auto;padding:30px 28px 70px}.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:22px;display:flex;gap:8px;flex-wrap:wrap}.hero{padding:30px 32px 27px;background:var(--surface);border:1px solid var(--border);border-radius:13px;margin-bottom:20px}.eyebrow{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.6px;text-transform:uppercase}h1{font-size:clamp(26px,4vw,38px);line-height:1.45;letter-spacing:-.8px;margin:8px 0 6px}h2{font-size:25px;line-height:1.5;margin:0 0 12px}h3{font-size:19px;line-height:1.55;margin:24px 0 9px}h4{margin:10px 0 6px;font-size:16px}p{margin:0 0 13px}.subtitle,.muted{color:var(--muted)}.subtitle{font-size:15px;margin:0}.module-topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.topic{padding:7px 12px;border-radius:7px;border:1px solid var(--border);font-size:13px}.topic.active{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}.topic.pending{color:var(--muted);background:var(--bg)}.layout{display:grid;grid-template-columns:236px minmax(0,1fr);gap:22px;align-items:start}.sidebar{position:sticky;top:84px;max-height:calc(100vh - 105px);overflow:auto;padding:17px;background:var(--surface);border:1px solid var(--border);border-radius:11px}.sidebar strong{font-size:13px;display:block;margin:0 0 7px}.sidebar a{display:block;font-size:13px;color:var(--muted);line-height:1.6;padding:9px 9px;border-radius:6px}.sidebar a:hover,.sidebar a.current{background:var(--accent-light);color:var(--accent);text-decoration:none;font-weight:700}.side-divider{border:0;border-top:1px solid var(--border);margin:14px 0}.side-quiz{display:flex!important;justify-content:space-between;font-weight:700;color:var(--accent)!important}.content{min-width:0}.mobile-jump{display:none}.section{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:17px;padding:27px;scroll-margin-top:10px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.period{display:inline-block;border:1px solid #d8e3da;background:var(--accent-light);color:var(--accent);padding:2px 10px;border-radius:6px;font-size:13px;font-weight:700;white-space:nowrap;margin-bottom:12px}mark{background:var(--gold);color:inherit;padding:1px 3px;border-radius:3px;font-weight:700}strong{font-weight:700}.facts{background:#f7f9f7;border:1px solid #e2e9e3;border-radius:8px;padding:14px 16px;margin:17px 0}.facts h4,.shortcut h4{color:var(--accent);margin:0 0 7px}.facts ul{margin:0}.shortcut{margin:17px 0 3px;background:#edf4f0;border-left:3px solid var(--accent);border-radius:0 7px 7px 0;padding:13px 16px}.shortcut p:last-child,.facts p:last-child,.warning p:last-child{margin-bottom:0}.warning{background:#fff9eb;border:1px solid #f0dfb4;border-radius:8px;padding:13px 15px;margin:15px 0;color:#5f471e}.warning h4{margin:0 0 6px;color:var(--warn)}.cite{color:var(--accent);font-size:11px;vertical-align:super;font-weight:700;padding-left:2px;white-space:nowrap}ul,ol{padding-left:23px;margin:7px 0 15px}li{padding-bottom:5px}.route{display:flex;align-items:center;flex-wrap:wrap;gap:5px;background:#f7f9f7;border:1px solid var(--border);padding:13px;border-radius:8px;margin:15px 0}.route span{border-radius:5px;background:#e7eee8;color:var(--accent);padding:5px 9px;font-size:13px;font-weight:700}.route i{color:var(--muted);font-style:normal}.timeline{display:grid;grid-template-columns:85px minmax(0,1fr);gap:0;align-items:stretch}.timeline dt{font-size:14px;font-weight:800;color:var(--accent);padding:9px 10px 14px 0}.timeline dd{margin:0;border-left:2px solid #dce7de;padding:9px 0 14px 19px;position:relative;line-height:1.7}.timeline dd:before{content:"";position:absolute;left:-6px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--accent);border:1px solid white}.timeline dd small{display:block;color:var(--muted);font-size:13px}.table-scroll{overflow:auto;border:1px solid var(--border);border-radius:7px;margin:15px 0}table{border-collapse:collapse;width:100%;min-width:400px}th{text-align:left;background:#f1f5f2;color:var(--accent);font-size:13px}td,th{padding:11px 13px;border-bottom:1px solid var(--border);vertical-align:top}td{font-size:14px}tr:last-child td{border-bottom:0}.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.memory-card{background:#f7f9f7;padding:15px;border:1px solid #e1e7e2;border-radius:8px}.memory-card p{font-size:14px;margin:6px 0 0}.memory-card b{font-size:17px;color:var(--accent)}.btn{border-radius:7px;padding:9px 15px;border:1px solid var(--border);background:white;color:var(--text);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:6px;line-height:1.5}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.btn:hover{filter:brightness(.96);text-decoration:none}.btn:disabled{opacity:.45;cursor:not-allowed}.quiz-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0 10px}.stat{background:#f7f9f7;padding:12px 8px;border:1px solid var(--border);border-radius:8px;text-align:center}.stat b{font-size:24px;color:var(--accent);display:block;line-height:1.2}.stat span{font-size:12px;color:var(--muted)}.progress-track{height:6px;background:#e7ebe7;border-radius:8px;overflow:hidden;margin:12px 0 20px}.progress-fill{background:var(--accent);height:100%;width:0;transition:width .2s}.quiz-controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.quiz-controls select,.mobile-jump select{min-width:0;padding:9px 10px;border-radius:7px;border:1px solid var(--border);background:white;color:var(--text);font-size:13px}.qbox{border:1px solid var(--border);border-radius:9px;padding:20px;background:#fff}.qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;gap:8px;margin-bottom:13px}.qtitle{font-size:18px;font-weight:700;line-height:1.65;margin:0 0 13px}.options{display:grid;gap:8px}.option{width:100%;text-align:left;border:1px solid var(--border);border-radius:7px;background:#fff;padding:12px;display:flex;gap:10px;align-items:baseline;color:var(--text);font-size:14px;line-height:1.65}.option:hover:not(:disabled){border-color:var(--accent);background:#f5f8f5}.option:disabled{cursor:default}.option .letter{color:var(--muted);font-size:12px;font-weight:800;min-width:19px}.option.right{background:#e8f5ec;border-color:#76ac85;color:#255c37}.option.wrong{background:#fff0ed;border-color:#d89990;color:#8f2b28}.feedback{margin-top:13px;padding:12px;border-radius:7px;font-size:14px;background:var(--accent-light);color:var(--accent)}.feedback.bad{background:#fff4e9;color:#7d4619}.quiz-nav{display:flex;justify-content:space-between;gap:8px;margin-top:13px}.quiz-nav .btn{flex:1}.source-list{font-size:14px;padding-left:24px}.source-list li{padding:7px 2px;border-bottom:1px solid var(--border)}.source-list li:last-child{border:0}.source-list a{overflow-wrap:anywhere;font-weight:600}.foot{max-width:1160px;margin:auto;padding:0 28px 25px;color:var(--muted);font-size:12px;text-align:center}.review-list{display:flex;gap:6px;flex-wrap:wrap;margin:13px 0}.qchip{width:34px;height:34px;padding:0;border:1px solid var(--border);background:white;color:var(--muted);border-radius:6px;font-size:12px}.qchip.is-right{background:#e8f5ec;border-color:#a6ceae;color:#27724f}.qchip.is-wrong{background:#fdebe7;border-color:#e3aa9e;color:#a63b35}.qchip.is-current{outline:2px solid var(--accent);outline-offset:1px}.hide{display:none!important}details summary{cursor:pointer;font-size:14px;font-weight:700;color:var(--accent);margin:10px 0}noscript{display:block;margin:10px 0}
+@media(max-width:850px){.layout{display:block}.sidebar{display:none}.mobile-jump{display:flex;gap:8px;position:sticky;top:64px;z-index:15;background:var(--bg);padding:9px 0;margin-bottom:8px}.mobile-jump select{flex:1}.wrap{padding:23px 18px 50px}.hero{padding:24px;margin-bottom:10px}.section{padding:23px}html{scroll-padding-top:125px}}
+@media(max-width:480px){body{font-size:15px;line-height:1.8}.nav{padding:0 16px}.wrap{padding:18px 13px 40px}.hero,.section{padding:18px 16px}.hero h1{font-size:25px}.section h2{font-size:21px}.memory-grid{grid-template-columns:1fr}.qbox{padding:15px}.quiz-stats{gap:5px}.stat b{font-size:19px}.stat span{font-size:11px}.timeline{grid-template-columns:70px 1fr}.timeline dt{font-size:12px}.timeline dd{padding-left:14px}.qtitle{font-size:16px}.topic{font-size:12px}.quiz-controls select{flex:1}.quiz-controls .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,.sidebar,.mobile-jump,.module-topics,.quiz-controls,.quiz-nav,.review-list,#quiz,.foot{display:none!important}.wrap{max-width:none;padding:0}.layout{display:block}.section,.hero{border:0;padding:0;margin:18px 0;break-inside:avoid}body{background:white;font-size:12pt}.table-scroll{overflow:visible}a{color:inherit}html{scroll-padding-top:0}}
+</style>
+</head>
+<body>
+<header><nav class="nav"><a href="../index.html" class="brand"><span class="logo">S.</span> studyroom</a><a href="../index.html" class="nav-link">← Study library</a></nav></header>
+<div class="wrap">
+<div class="breadcrumb"><a href="../index.html">Study materials</a><span>/</span><span>കേരള ചരിത്രം</span><span>/</span><span>Module 1</span></div>
+<div class="hero" id="top">
+<div class="eyebrow">കേരള ചരിത്രം · Module 1</div>
+<h1>യൂറോപ്യന്മാരുടെ വരവ്</h1>
+<p class="subtitle">Chapter 1 — പോർച്ചുഗീസുകാർ (1498–1663; ഇന്ത്യയിലെ അവസാന പോർച്ചുഗീസ് അധീനപ്രദേശങ്ങൾ 1961 വരെ)</p>
+<div class="module-topics" aria-label="Module chapters"><a class="topic active" href="#story" aria-current="page">പോർച്ചുഗീസുകാർ</a><span class="topic pending" title="ഇതുവരെ തയ്യാറാക്കിയിട്ടില്ല">ഡച്ചുകാർ · പിന്നീട്</span><span class="topic pending" title="ഇതുവരെ തയ്യാറാക്കിയിട്ടില്ല">ഇംഗ്ലീഷുകാർ · പിന്നീട്</span><span class="topic pending" title="ഇതുവരെ തയ്യാറാക്കിയിട്ടില്ല">ഫ്രഞ്ചുകാർ · പിന്നീട്</span></div>
+</div>
+<div class="layout">
+<aside class="sidebar" aria-label="Chapter navigation"><strong>ഈ അധ്യായത്തിൽ</strong><div id="sideLinks"></div><hr class="side-divider"><a class="side-quiz" href="#quiz">MCQ Question Bank <span id="sideCount">→</span></a><a href="#sources">സ്രോതസ്സുകൾ</a></aside>
+<div class="content">
+<div class="mobile-jump"><select id="jump" aria-label="വിഷയം തിരഞ്ഞെടുക്കുക"></select><a class="btn primary" href="#quiz">MCQ</a></div>
+<section class="section" id="story" data-nav="ആമുഖം — യൂറോപ്പിൽ നിന്ന് കേരളത്തിലേക്ക്">
+<span class="period">1453–1497</span><h2>1. എന്തിനാണ് പോർച്ചുഗീസുകാർ ഇന്ത്യയിലേക്ക് വന്നത്?</h2>
+<p>കഥ തുടങ്ങുന്നത് കേരളത്തിലല്ല, യൂറോപ്പിലാണ്. മലബാറിലെ കുരുമുളകിന് യൂറോപ്പിൽ വലിയ വിലയായിരുന്നു. അറബ് വ്യാപാരികളും മറ്റു ഇടനിലക്കാരും വഴിയാണ് സുഗന്ധവ്യഞ്ജനങ്ങൾ യൂറോപ്പിൽ എത്തിയത്. <mark>1453-ൽ ഓട്ടോമൻ തുർക്കികൾ കോൺസ്റ്റാന്റിനോപ്പിൾ കീഴടക്കിയതോടെ</mark> പഴയ കരവ്യാപാര മാർഗങ്ങളിലുള്ള ആശ്രയം കുറയ്ക്കാനുള്ള ശ്രമം ശക്തമായി. വ്യാപാരം മുഴുവൻ നിലച്ചുവെന്നല്ല; വിലകുറച്ച് നേരിട്ട് ചരക്ക് ലഭ്യമാക്കാൻ കടൽമാർഗം അന്വേഷിച്ചു.</p>
+<p>കപ്പൽ നിർമാണം, ഭൂപടം, കോമ്പസ്, നാവികവിദ്യ എന്നിവയിലെ പുരോഗതിയും പോർച്ചുഗീസ് രാജകീയ പിന്തുണയും യാത്ര സാധ്യമാക്കി. <mark>1488-ൽ ബർത്തലോമിയോ ഡയസ്</mark> ആഫ്രിക്കയുടെ തെക്കേ മുനമ്പ് ചുറ്റി കടക്കാനാകുമെന്ന് തെളിയിച്ചു. ശുഭപ്രതീക്ഷാമുനമ്പ് (Cape of Good Hope) വഴി ഇന്ത്യയിലെത്താനുള്ള സാധ്യത ഉറപ്പിച്ചു. <mark>1497-ൽ മാനുവൽ ഒന്നാമന്റെ</mark> പിന്തുണയോടെ വാസ്കോഡ ഗാമ ലിസ്ബണിൽ നിന്ന് പുറപ്പെട്ടു. <a class="cite" href="#s1">[1]</a><a class="cite" href="#s3">[3]</a></p>
+<div class="facts"><h4>PSC ഓർത്തിരിക്കേണ്ടത്</h4><ul><li><b>1453</b> — കോൺസ്റ്റാന്റിനോപ്പിളിന്റെ പതനം.</li><li><b>1488</b> — ഡയസ്; ശുഭപ്രതീക്ഷാമുനമ്പ്.</li><li><b>1497</b> — ഗാമയുടെ യാത്ര ആരംഭിച്ചു; രാജാവ് മാനുവൽ I.</li><li>ആധുനിക കാലത്തെ യൂറോപ്യൻ സമുദ്രവ്യാപാര ശക്തികളിൽ ഇന്ത്യയിലെത്തിയ ആദ്യത്തേത് — പോർച്ചുഗീസുകാർ; പ്രധാന ശക്തികളുടെ ക്രമം: പോർച്ചുഗീസ് → ഡച്ച് → ഇംഗ്ലീഷ് → ഫ്രഞ്ച് (ഇന്ത്യയിലെ വ്യാപാര പ്രവേശനത്തിന്റെ പൊതുവായ ക്രമം).</li></ul></div>
+<div class="shortcut"><h4>ഓർമക്കുറിപ്പ്</h4><p><b>53-ൽ വഴി തടസ്സം · 88-ൽ മുനമ്പ് · 97-ൽ യാത്ര · 98-ൽ കാപ്പാട്</b><br>1453 → 1488 → 1497 → 1498.</p></div>
+</section>
+<section class="section" id="gama" data-nav="1498 — വാസ്കോഡ ഗാമ">
+<span class="period">1497–1499</span><h2>2. ഗാമയുടെ യാത്രയും കേരളത്തിലെ ആദ്യ വരവും</h2>
+<p>പോർച്ചുഗലിൽ നിന്ന് അറ്റ്ലാന്റിക് സമുദ്രത്തിലൂടെ തെക്കോട്ടും ആഫ്രിക്കയുടെ മുനമ്പ് ചുറ്റി കിഴക്കൻ തീരത്തേക്കും യാത്ര ചെയ്തു. മാലിന്ദിയിൽ ലഭിച്ച പ്രാദേശിക നാവികസഹായത്തോടെ ഇന്ത്യൻ മഹാസമുദ്രവും അറബിക്കടലും കടന്ന് കോഴിക്കോട് തീരത്തെത്തി.</p>
+<div class="route" aria-label="പ്രധാന യാത്രാമാർഗം"><span>ലിസ്ബൺ</span><i>→</i><span>അറ്റ്ലാന്റിക്</span><i>→</i><span>ശുഭപ്രതീക്ഷാമുനമ്പ്</span><i>→</i><span>മൊസാംബിക്ക്</span><i>→</i><span>മൊംബാസ</span><i>→</i><span>മാലിന്ദി</span><i>→</i><span>അറബിക്കടൽ</span><i>→</i><span>കോഴിക്കോട്</span></div>
+<p><mark>1498 മേയ് 20</mark> — കോഴിക്കോട് തീരത്തെത്തിയ പൊതുവായി അംഗീകരിക്കുന്ന തീയതി. കാപ്പാട് (ചേമഞ്ചേരി പഞ്ചായത്ത്) ആണ് പാഠപുസ്തകങ്ങളിലെ പ്രശസ്തമായ വരവുസ്ഥലം. പന്തലായനി കൊല്ലം ആയിരുന്നു യഥാർഥ ഇറങ്ങൽസ്ഥലം എന്ന അഭിപ്രായവും ചില ചരിത്രകാരന്മാർക്കുണ്ട്; കാപ്പാട്ടെ സ്മാരകത്തിൽ മേയ് 27 എന്നും രേഖപ്പെടുത്തിയിട്ടുണ്ട്. PSC തീയതിയായി പൊതുവേ മേയ് 20 ഉപയോഗിക്കുന്നു. <a class="cite" href="#s1">[1]</a><a class="cite" href="#s3">[3]</a><a class="cite" href="#s4">[4]</a></p>
+<div class="facts"><h4>കപ്പലുകളും സ്മാരകവും</h4><ul><li><b>São Gabriel</b> — ഗാമയുടെ പ്രധാന കപ്പൽ.</li><li><b>São Rafael</b>, <b>Berrio</b> — ഇന്ത്യയിലെത്തിയ മറ്റു പ്രധാന കപ്പലുകൾ. യാത്ര ആരംഭിച്ചപ്പോൾ ഇവയ്ക്ക് പുറമേ ഒരു ചരക്കുകപ്പലും ഉണ്ടായിരുന്നു.</li><li><b>Padrão (പദ്രാവോ)</b> — പോർച്ചുഗീസ് സ്മാരകസ്തംഭം; പ്രശസ്തമായ ഗാമ സ്തംഭം മാലിന്ദി, കെനിയയിലാണ്. <a class="cite" href="#s5">[5]</a></li></ul></div>
+<div class="warning"><h4>ചരിത്രപരമായ തർക്കം</h4><p>പഴയ PSC പഠനക്കുറിപ്പുകളിൽ ഗാമയുടെ വഴികാട്ടി അഹമ്മദ് ഇബ്നു മജീദ് എന്ന് കാണാം. പുതിയ ചരിത്രപഠനങ്ങൾ ഈ കഥയെ അംഗീകരിക്കുന്നില്ല. സുരക്ഷിതമായ ചരിത്രവസ്തുത: മാലിന്ദിയിൽ നിന്ന് ഒരു പ്രാദേശിക നാവികൻ ഗാമയെ സഹായിച്ചു; വ്യക്തിയുടെ പേര് നിർണായകമായി സ്ഥാപിക്കപ്പെട്ടിട്ടില്ല. <a class="cite" href="#s6">[6]</a></p></div>
+</section>
+<section class="section" id="kerala" data-nav="കേരളത്തിലെ അധികാരികളും സംഘർഷവും">
+<span class="period">1498</span><h2>3. അന്ന് കേരളം എങ്ങനെയായിരുന്നു?</h2>
+<p>കേരളം ഒരൊറ്റ ഭരണകൂടമായിരുന്നില്ല. കോഴിക്കോട്, കോലത്തുനാട്, കൊച്ചി, വേണാട് തുടങ്ങിയ രാജ്യങ്ങൾ ഉണ്ടായിരുന്നു. കോഴിക്കോട് പ്രധാന അന്താരാഷ്ട്ര വ്യാപാരകേന്ദ്രമായിരുന്നു; അറബ്, ചൈനീസ് വ്യാപാരികൾ ഇവിടെ നേരത്തേ എത്തിയിരുന്നു. ഗാമയുടെ ലക്ഷ്യം പുതിയൊരു വിപണി ഉണ്ടാക്കുകയല്ല, നിലവിലുള്ള സുഗന്ധവ്യഞ്ജന വ്യാപാരത്തിൽ നേരിട്ടുള്ള നിയന്ത്രണം നേടുകയായിരുന്നു.</p>
+<div class="table-scroll"><table><thead><tr><th>പ്രദേശം</th><th>ഭരണാധികാരി / രാജവംശം</th><th>ബന്ധം</th></tr></thead><tbody><tr><td>കോഴിക്കോട്</td><td><b>സാമൂതിരി</b></td><td>പോർച്ചുഗീസ് വ്യാപാര കുത്തകയെ എതിർത്തു.</td></tr><tr><td>കണ്ണൂർ / കോലത്തുനാട്</td><td><b>കോലത്തിരി</b></td><td>ഗാമയ്ക്ക് വ്യാപാരാനുമതി നൽകി.</td></tr><tr><td>കൊച്ചി</td><td>കൊച്ചി രാജാവ്</td><td>സാമൂതിരിയുമായുള്ള മത്സരത്തിൽ പോർച്ചുഗീസുമായി സഖ്യം.</td></tr><tr><td>തെക്കൻ കേരളം</td><td>വേണാട്</td><td>പിൽക്കാല തിരുവിതാംകൂറിന്റെ മുൻഗാമിയായ രാജ്യം.</td></tr></tbody></table></div>
+<h3>എന്തുകൊണ്ട് കണ്ണൂരിലേക്ക്?</h3><p>അറബ് വ്യാപാരികളെ പുറത്താക്കാനും പോർച്ചുഗീസുകാർക്ക് മാത്രം വ്യാപാരാവകാശം നൽകാനും സാമൂതിരി തയ്യാറായില്ല. വടക്കൻ കേരളത്തിലെ കോലത്തിരി സാമൂതിരിയുടെ രാഷ്ട്രീയ എതിരാളിയായിരുന്നു. കണ്ണൂരിൽ വ്യാപാരാനുമതി ലഭിച്ചതോടെ ഗാമയ്ക്ക് ഒരു പകരം വിപണി കിട്ടി. <a class="cite" href="#s1">[1]</a><a class="cite" href="#s2">[2]</a></p>
+<div class="facts"><h4>കാരണം → ഫലം</h4><p>വ്യാപാര കുത്തക ആവശ്യം → സാമൂതിരിയുടെ നിരാകരണം → മറ്റു കേരള രാജ്യങ്ങളുമായി പോർച്ചുഗീസ് സഖ്യം → ദീർഘകാല സംഘർഷം.</p></div>
+</section>
+<section class="section" id="cabral" data-nav="1500–1503 — കബ്രാൾ, കോട്ടകൾ">
+<span class="period">1500–1503</span><h2>4. കബ്രാൾ വന്നപ്പോൾ വ്യാപാരം രാഷ്ട്രീയമായി</h2>
+<p>ആദ്യ യാത്രയുടെ വിജയത്തിനു പിന്നാലെ <mark>1500-ൽ പെഡ്രോ അൽവാരിസ് കബ്രാൾ</mark> ഇന്ത്യയിലേക്കുള്ള അടുത്ത പോർച്ചുഗീസ് ദൗത്യത്തിന് നേതൃത്വം നൽകി. ഈ യാത്രയിലാണ് ബ്രസീലിന്റെ തീരത്തെത്തി പോർച്ചുഗലിന്റെ അവകാശവാദം ഉന്നയിച്ചത്. കോഴിക്കോട് വ്യാപാരകേന്ദ്രം സ്ഥാപിക്കാൻ ശ്രമിച്ചു; <b>ഐറിസ് ഡി കൊറിയ (Aires de Correia)</b> വ്യാപാര പ്രതിനിധിയായിരുന്നു. സംഘർഷത്തെത്തുടർന്ന് കബ്രാൾ കൊച്ചിയുമായുള്ള ബന്ധത്തിന് പ്രാധാന്യം നൽകി. <a class="cite" href="#s7">[7]</a><a class="cite" href="#s8">[8]</a></p>
+<p><mark>1501-ൽ ജോവോ ഡ നോവ</mark> കണ്ണൂരിൽ വ്യാപാരശാലയുമായി ബന്ധപ്പെട്ട പ്രവർത്തനങ്ങൾ നടത്തി. <mark>1502-ൽ ഗാമ രണ്ടാം തവണ</mark> ഇന്ത്യയിലെത്തി. പോർച്ചുഗീസുകാർ വ്യാപാര താൽപര്യം സംരക്ഷിക്കാൻ ബലപ്രയോഗം വ്യാപിപ്പിച്ചു; കൊച്ചിയുമായുള്ള സഖ്യം കൂടുതൽ ശക്തമായി. <a class="cite" href="#s7">[7]</a><a class="cite" href="#s9">[9]</a></p>
+<div class="facts"><h4>1503 — രണ്ടു പേരുകൾ ഒരിക്കലും കുഴയ്ക്കരുത്</h4><div class="table-scroll"><table><thead><tr><th>കോട്ട</th><th>PSC വ്യത്യാസം</th></tr></thead><tbody><tr><td>ഫോർട്ട് മാനുവൽ / ഇമ്മാനുവൽ, കൊച്ചി</td><td><b>ഇന്ത്യയിലെ ആദ്യ യൂറോപ്യൻ കോട്ട</b> (SCERT).</td></tr><tr><td>പള്ളിപ്പുറം കോട്ട / ആയക്കോട്ട, വൈപ്പിൻ</td><td>ഇപ്പോഴും നിലനിൽക്കുന്ന ഏറ്റവും പഴയ യൂറോപ്യൻ സ്മാരകങ്ങളിലൊന്ന്; കേരള ടൂറിസം 1503 എന്ന് രേഖപ്പെടുത്തുന്നു.</td></tr></tbody></table></div><a class="cite" href="#s1">[1]</a><a class="cite" href="#s10">[10]</a></div>
+<div class="shortcut"><h4>ക്രമം മനസ്സിലാക്കാൻ</h4><p>ഗാമ (1498) → കബ്രാൾ (1500) → ജോവോ ഡ നോവ (1501) → ഗാമ വീണ്ടും (1502) → കൊച്ചിയിൽ കോട്ട (1503).</p></div>
+</section>
+<section class="section" id="almeida" data-nav="1505–1515 — അൽമേഡ, അൽബുക്കർക്ക്">
+<span class="period">1505–1515</span><h2>5. വ്യാപാരത്തിൽ നിന്ന് സാമ്രാജ്യത്തിലേക്ക്</h2>
+<h3>ഫ്രാൻസിസ്കോ ഡി അൽമേഡ — 1505–1509</h3>
+<p><mark>ഇന്ത്യയിലെ ആദ്യ പോർച്ചുഗീസ് വൈസ്രോയി</mark>. കടലിലെ വ്യാപാരവും നാവിക മേൽക്കോയ്മയും നിയന്ത്രിക്കുന്നതിന് മുൻഗണന നൽകിയ നയമാണ് <b>നീലജല നയം (Blue Water Policy)</b> എന്നറിയപ്പെടുന്നത്. <b>1505-ൽ കണ്ണൂരിൽ സെന്റ് ആഞ്ചലോസ് കോട്ട</b> നിർമിച്ചു. <b>1509-ലെ ദിയു നാവികയുദ്ധം</b> പോർച്ചുഗീസ് സമുദ്രമേൽക്കോയ്മയെ ശക്തിപ്പെടുത്തി. <a class="cite" href="#s9">[9]</a><a class="cite" href="#s11">[11]</a></p>
+<h3>അൽഫോൻസോ ഡി അൽബുക്കർക്ക് — 1509–1515</h3>
+<p>അൽമേഡയുടെ പിൻഗാമിയായ അൽബുക്കർക്ക് ഗവർണറായി. കടൽനിയന്ത്രണത്തിന് പുറമേ പ്രധാന തുറമുഖങ്ങൾ അധീനമാക്കി സ്ഥിരമായ ഭരണകേന്ദ്രങ്ങൾ സ്ഥാപിക്കുന്നതിൽ ശ്രദ്ധിച്ചു. <mark>1510-ൽ ഗോവ</mark> ബിജാപൂർ സുൽത്താനിൽ നിന്ന് പിടിച്ചെടുത്തു; ഇന്ത്യയിലെ പോർച്ചുഗീസ് സാമ്രാജ്യത്തിന്റെ യഥാർഥ സ്ഥാപകനായി ഓർക്കുന്നു. പോർച്ചുഗീസ് പുരുഷന്മാരും പ്രാദേശിക സ്ത്രീകളും തമ്മിലുള്ള വിവാഹങ്ങളെ പ്രോത്സാഹിപ്പിച്ച് സ്ഥിരതാമസ സമൂഹം രൂപപ്പെടുത്താൻ ശ്രമിച്ചു (Casados). ഗോവയിലെ സ്വന്തം ഭരണപ്രദേശത്ത് സതി നിരോധിക്കുന്നതിനുള്ള നടപടിയും സ്വീകരിച്ചു. <a class="cite" href="#s12">[12]</a><a class="cite" href="#s25">[25]</a></p>
+<p>1510-ൽ ഫെർണാണ്ടോ കുട്ടിനോ (Marshal Fernando Coutinho) നയിച്ച കോഴിക്കോട് കീഴടക്കാനുള്ള ശ്രമം പരാജയപ്പെട്ടു. <a class="cite" href="#s26">[26]</a> കോഴിക്കോടുമായുള്ള സംഘർഷത്തിനുശേഷം <mark>1513-ൽ സാമൂതിരിയുമായി സന്ധി</mark> ഉണ്ടായി (PSC നോട്ടുകളിൽ കണ്ണൂർ സന്ധി); കോഴിക്കോട് കോട്ട പണിയാനുള്ള അനുമതിയും ലഭിച്ചു. <a class="cite" href="#s7">[7]</a></p>
+<div class="facts"><h4>Cartaz System / കാർട്ടാസ്</h4><p>ആദ്യകാല 16-ാം നൂറ്റാണ്ടിൽ പോർച്ചുഗീസുകാർ ഇന്ത്യൻ മഹാസമുദ്ര വ്യാപാരത്തെ നിയന്ത്രിക്കുന്നതിന് നടപ്പാക്കിയ കടൽയാത്രാ അനുമതിപത്രം. വ്യാപാരക്കപ്പലുകൾ നിർദിഷ്ട യാത്രയ്ക്കും തുറമുഖങ്ങൾക്കും പാസ് വാങ്ങേണ്ടിവന്നു. ലക്ഷ്യം: വ്യാപാരം നിയന്ത്രിക്കുക, തീരുവ ഈടാക്കുക, കുത്തക ഉറപ്പാക്കുക. <a class="cite" href="#s12">[12]</a></p></div>
+<div class="shortcut"><h4>അൽമേഡ vs അൽബുക്കർക്ക്</h4><p><b>അൽമേഡ = കടൽ</b> (നീലജലം, 1505 കണ്ണൂർ, 1509 ദിയു).<br><b>അൽബുക്കർക്ക് = കര + കടൽ</b> (1510 ഗോവ, സ്ഥിരഭരണം).</p></div>
+</section>
+<section class="section" id="gama-death" data-nav="1523–1531 — ഗാമയുടെ അന്ത്യം, ചാലിയം">
+<span class="period">1523–1531</span><h2>6. ഗാമയുടെ അവസാന വരവും ചാലിയം കോട്ടയും</h2>
+<p><b>1523</b> — കൊടുങ്ങല്ലൂരിലെ <mark>കോട്ടപ്പുറം കോട്ട</mark> പോർച്ചുഗീസുകാർ നിർമിച്ചു. <a class="cite" href="#s13">[13]</a> <b>1524</b> — ഗാമ മൂന്നാം തവണ വൈസ്രോയിയായി ഇന്ത്യയിലെത്തി; കൊച്ചിയിൽ വച്ച് <mark>1524 ഡിസംബർ 24</mark>-ന് മരിച്ചു. ആദ്യം സെന്റ് ഫ്രാൻസിസ് പള്ളിയിലാണ് അടക്കം ചെയ്തത്. അവശിഷ്ടങ്ങൾ 1539-ൽ പോർച്ചുഗലിലേക്ക് കൊണ്ടുപോയി; ഇന്ന് ലിസ്ബണിലെ <b>ജെറോണിമോസ് മഠത്തിൽ</b> അദ്ദേഹത്തിന്റെ ശവകുടീരം കാണാം. <a class="cite" href="#s14">[14]</a><a class="cite" href="#s27">[27]</a></p>
+<div class="facts"><h4>ഗാമയുടെ മൂന്ന് വരവുകൾ</h4><p><b>1498</b> — ആദ്യ വരവ് · <b>1502</b> — രണ്ടാം വരവ് · <b>1524</b> — മൂന്നാം വരവ്, വൈസ്രോയി, മരണം.</p></div>
+<p><mark>1531-ൽ നുനോ ഡ കുൻഹയുടെ</mark> ഭരണകാലത്ത് ചാലിയത്ത് പോർച്ചുഗീസ് കോട്ട നിർമിച്ചു. കോഴിക്കോട് സാമൂതിരിയുടെ പ്രധാന വ്യാപാരമേഖലയെ സമ്മർദത്തിലാക്കുന്ന നിലയിലായിരുന്നു ഈ കോട്ട. അതുകൊണ്ടാണ് പഠനക്കുറിപ്പുകളിൽ ഇതിനെ സാമൂതിരിയുടെ കണ്ഠത്തിലേക്ക് നീട്ടിയ പീരങ്കി എന്ന ഉപമയിൽ ഓർക്കുന്നത് (ഉദ്ധരണിയുടെ യഥാർഥ കർത്താവിനെ ഇവിടെ സ്ഥിരീകരിച്ചിട്ടില്ല). <a class="cite" href="#s15">[15]</a></p>
+<p><mark>1530-ൽ നുനോ ഡ കുൻഹ</mark> പോർച്ചുഗീസ് ഇന്ത്യയുടെ തലസ്ഥാനം കൊച്ചിയിൽ നിന്ന് ഗോവയിലേക്ക് മാറ്റി. <a class="cite" href="#s28">[28]</a> 1540-ൽ സാമൂതിരിയുമായുള്ള <b>പൊന്നാനി സന്ധി</b> ഉണ്ടായി; ദീർഘകാല വ്യാപാര-രാഷ്ട്രീയ പ്രശ്നങ്ങൾ ഇതോടെ അവസാനിച്ചില്ല. <a class="cite" href="#s15">[15]</a><a class="cite" href="#s16">[16]</a></p>
+</section>
+<section class="section" id="kunjali" data-nav="16-ാം നൂറ്റാണ്ട് — കുഞ്ഞാലി മരക്കാർമാർ">
+<span class="period">1500-കളിൽ–1600</span><h2>7. കുഞ്ഞാലി മരക്കാർമാർ: കേരളത്തിന്റെ സമുദ്ര ചെറുത്തുനിൽപ്പ്</h2>
+<p>സാമൂതിരിയുടെ നാവികസേനാ മേധാവികൾക്ക് നൽകിയ സ്ഥാനപ്പേരാണ് <mark>കുഞ്ഞാലി മരക്കാർ</mark>. പോർച്ചുഗീസുകാർ മലബാറിലെ സമുദ്രവ്യാപാരം നിയന്ത്രിക്കാൻ ശ്രമിച്ചപ്പോൾ മരക്കാർമാർ സാമൂതിരിയുടെ നാവിക ചെറുത്തുനിൽപ്പിന് നേതൃത്വം നൽകി. തീരത്തെക്കുറിച്ചുള്ള പ്രാദേശിക അറിവും ഗറില്ലാ രീതിയിലുള്ള പ്രതിരോധവും പ്രധാനമായിരുന്നു.</p>
+<div class="table-scroll"><table><thead><tr><th>കുഞ്ഞാലി</th><th>പൊതുവായി ഉപയോഗിക്കുന്ന പേര്</th><th>ഓർക്കേണ്ടത്</th></tr></thead><tbody><tr><td>I</td><td>കുട്ടി അലി</td><td>ആദ്യകാല നാവിക ചെറുത്തുനിൽപ്പ്</td></tr><tr><td>II</td><td>കുട്ടി പോക്കർ</td><td>ചെറുത്തുനിൽപ്പിന്റെ തുടർച്ച</td></tr><tr><td>III</td><td><b>പട്ടു മരക്കാർ</b></td><td><b>1571 — ചാലിയം കോട്ടയുടെ പതനം</b></td></tr><tr><td>IV</td><td><b>മുഹമ്മദ് അലി</b></td><td>1600 — ഗോവയിൽ വധിക്കപ്പെട്ടു</td></tr></tbody></table></div>
+<p class="muted" style="font-size:13px">വിവിധ ചരിത്രഗ്രന്ഥങ്ങളിൽ ഒന്നാമത്തെയും നാലാമത്തെയും മരക്കാർമാരുടെ പേരുകളിൽ വ്യത്യാസങ്ങൾ കാണാം. ക്രമം സൗത്ത് ഇന്ത്യൻ ഹിസ്റ്ററി കോൺഗ്രസ് പ്രബന്ധം അനുസരിച്ചാണ്; SCERT പ്രധാനമായി III, IV-ന്റെ സംഭവങ്ങളെ ഊന്നിപ്പറയുന്നു. <a class="cite" href="#s17">[17]</a><a class="cite" href="#s1">[1]</a></p>
+<h3>1571 — വലിയ വഴിത്തിരിവ്</h3><p>സാമൂതിരിയുടെ നേതൃത്വത്തിലും മൂന്നാം കുഞ്ഞാലിയുടെ സഹായത്തോടെയും ചാലിയം കോട്ട പോർച്ചുഗീസുകാരിൽ നിന്ന് തിരിച്ചുപിടിച്ചു. ഈ വിജയത്തിനു ശേഷം കുഞ്ഞാലിക്ക് വടകരയ്ക്കു സമീപം പുതുപ്പണത്ത് കോട്ട നിർമിക്കാൻ അനുമതി ലഭിച്ചു. <b>മരക്കാർ കോട്ട</b> (1572) അവരുടെ ആസ്ഥാനമായി. <a class="cite" href="#s2">[2]</a><a class="cite" href="#s7">[7]</a><a class="cite" href="#s16">[16]</a></p>
+<h3>1600 — നാലാം കുഞ്ഞാലിയുടെ അന്ത്യം</h3><p>കുഞ്ഞാലി IV-ന്റെ വളർന്ന രാഷ്ട്രീയ സ്വാധീനവും സാമൂതിരിയുമായുള്ള അഭിപ്രായവ്യത്യാസങ്ങളും ബന്ധം വഷളാക്കി. സാമൂതിരി പോർച്ചുഗീസുകാരുമായി സഹകരിച്ചു; കുഞ്ഞാലി കീഴടങ്ങേണ്ടിവന്നു. പോർച്ചുഗീസുകാർ അദ്ദേഹത്തെ ഗോവയിലേക്ക് കൊണ്ടുപോയി വധിച്ചു. ഇത് മരക്കാർമാരുടെ സംഘടിത പ്രതിരോധത്തിന്റെ നിർണായക അന്ത്യമായിരുന്നു. <a class="cite" href="#s1">[1]</a><a class="cite" href="#s16">[16]</a></p>
+<div class="facts"><h4>ചരിത്രം അറിയാൻ രണ്ട് കൃതികൾ</h4><ul><li><b>ഫത്ഹുൽ മുബീൻ</b> — ഖാസി മുഹമ്മദ്; ചാലിയം വിജയത്തെ പ്രശംസിക്കുന്ന അറബി കവിത.</li><li><b>തുഹ്ഫത്തുൽ മുജാഹിദീൻ</b> — ശൈഖ് സൈനുദ്ദീൻ മഖ്ദൂം II; മലബാറിലെ പോർച്ചുഗീസ് അധിനിവേശവും പ്രതിരോധവും വിവരിക്കുന്ന അറബി ചരിത്രകൃതി; ബിജാപൂർ സുൽത്താൻ അലി ആദിൽ ഷായ്ക്ക് സമർപ്പിച്ചു. <a class="cite" href="#s2">[2]</a><a class="cite" href="#s18">[18]</a></li></ul></div>
+<div class="shortcut"><h4>ഓർമക്കുറിപ്പ്</h4><p><b>31 — പണിതു · 71 — പിടിച്ചു · 72 — പുതിയ കോട്ട · 1600 — IV-ന്റെ അന്ത്യം</b> (1531, 1571, 1572, 1600). III = ചാലിയം; IV = ഗോവ.</p></div>
+</section>
+<section class="section" id="culture" data-nav="സംഭാവനകൾ & മതചരിത്രം">
+<span class="period">16–17-ാം നൂറ്റാണ്ടുകൾ</span><h2>8. പോർച്ചുഗീസ് സ്വാധീനം കേരളത്തിൽ</h2>
+<p>കൊളോണിയൽ അധിനിവേശത്തിന്റെ അക്രമവും വ്യാപാരനിയന്ത്രണവും കൂടാതെ, കാർഷികം, ഭാഷ, വാസ്തുവിദ്യ, മതവിദ്യാഭ്യാസം തുടങ്ങിയ മേഖലകളിലും ബന്ധത്തിന്റെ ഫലങ്ങൾ ഉണ്ടായി. സംഭാവനകൾ പഠിക്കുമ്പോൾ തദ്ദേശീയ സമൂഹങ്ങളുടെ നേരത്തെയുള്ള ആചാരങ്ങളും ചരിത്രവും മായ്ച്ചുകളയരുത്.</p>
+<div class="table-scroll"><table><thead><tr><th>മേഖല</th><th>പഠിക്കേണ്ടത്</th></tr></thead><tbody><tr><td>കൃഷി</td><td>കശുമാവ് (പറങ്കിമാവ്), പപ്പായ, പേരയ്ക്ക, കൈതച്ചക്ക തുടങ്ങിയ വിളകളുടെ പ്രചാരം.</td></tr><tr><td>ഭാഷ</td><td>മേശ, ചാവി തുടങ്ങിയ പോർച്ചുഗീസ് സ്വാധീനമുള്ള വാക്കുകൾ.</td></tr><tr><td>വാസ്തുവിദ്യ</td><td>യൂറോപ്യൻ / ഗോഥിക് സ്വാധീനമുള്ള കെട്ടിടശൈലി, കോട്ടകൾ, പള്ളികൾ.</td></tr><tr><td>കൊട്ടാരം</td><td><b>മട്ടാഞ്ചേരി കൊട്ടാരം</b> — പോർച്ചുഗീസുകാർ കൊച്ചി രാജാവായ വീര കേരളവർമ്മയ്ക്ക് നിർമിച്ചുനൽകി; ഡച്ചുകാർ പുതുക്കിപ്പണിതതിനാൽ ഡച്ച് പാലസ്.</td></tr><tr><td>വിദ്യാഭ്യാസം</td><td>സെമിനാരികളും അച്ചടിവിദ്യയും. ആദ്യകാല സെമിനാരി കൊടുങ്ങല്ലൂരിൽ (1541 ഓടെ; വിൻസെന്റ് ഡി ലാഗോസ്); വൈപ്പിക്കോട്ട (ചേന്ദമംഗലം) പ്രധാന ജെസ്യൂട്ട് കേന്ദ്രം.</td></tr><tr><td>കലാരൂപങ്ങൾ</td><td>ചവിട്ടുനാടകം, മാർഗംകളി എന്നിവയുടെ പ്രചാരം SCERT പരാമർശിക്കുന്നു; മാർഗംകളിക്ക് പഴയ തദ്ദേശീയ ക്രൈസ്തവ പാരമ്പര്യവുമുണ്ട്.</td></tr></tbody></table></div>
+<p><a class="cite" href="#s1">[1]</a><a class="cite" href="#s19">[19]</a><a class="cite" href="#s20">[20]</a></p>
+<h3>1599 — ഉദയംപേരൂർ സൂനഹദോസ്</h3><p>ഗോവ ആർച്ച് ബിഷപ്പ് അലക്സിസ് ഡി മെനസിസിന്റെ നേതൃത്വത്തിൽ നടന്ന സഭാസമ്മേളനം (Synod of Diamper). കേരളത്തിലെ സുറിയാനി ക്രൈസ്തവരെ റോമൻ കത്തോലിക്കാ സഭാനിയന്ത്രണത്തിലേക്ക് കൊണ്ടുവരാനുള്ള ശ്രമമായിരുന്നു. <a class="cite" href="#s21">[21]</a></p>
+<h3>1653 — കൂനൻ കുരിശ് സത്യം</h3><p>മട്ടാഞ്ചേരിയിൽ തോമസ് ക്രൈസ്തവരുടെ ഒരു വിഭാഗം പോർച്ചുഗീസ് സഭാനിയന്ത്രണത്തിനെതിരെ നടത്തിയ ചരിത്രപരമായ പ്രതിഷേധം. <a class="cite" href="#s22">[22]</a></p>
+<div class="warning"><h4>Draft notes-ലെ രണ്ട് സൂക്ഷിക്കേണ്ട കാര്യങ്ങൾ</h4><p>വരാപ്പുഴയെ ആദ്യ സെമിനാരിയായി എഴുതിയിരിക്കുന്നത് സ്ഥിരീകരിക്കുന്നില്ല; കൊടുങ്ങല്ലൂരിൽ 1541-ഓടെ ആദ്യകാല സെമിനാരി ആരംഭിച്ചതായി ഗവേഷണം രേഖപ്പെടുത്തുന്നു. മട്ടാഞ്ചേരി കൊട്ടാരത്തിന്റെ കൃത്യ നിർമാണവർഷത്തിൽ ഔദ്യോഗിക ടൂറിസം പേജുകൾ തമ്മിൽ പോലും ഭിന്നതയുണ്ട്; ഇവിടെ രാജാവിനും നിർമാതാക്കൾക്കും മുൻഗണന നൽകി. <a class="cite" href="#s19">[19]</a><a class="cite" href="#s20">[20]</a></p></div>
+</section>
+<section class="section" id="decline" data-nav="1663 & 1961 — പോർച്ചുഗീസ് അധിപത്യത്തിന്റെ അന്ത്യം">
+<span class="period">1663–1961</span><h2>9. പോർച്ചുഗീസുകാർ എപ്പോൾ പുറത്തായി?</h2>
+<p>കുഞ്ഞാലിമാരുടെ ശക്തമായ പ്രതിരോധം, വ്യാപാരകുത്തകയ്ക്കെതിരായ എതിർപ്പ്, ഭരണപരമായ ദൗർബല്യം, മറ്റ് യൂറോപ്യൻ ശക്തികളുടെ ഉയർച്ച എന്നിവ പോർച്ചുഗീസ് മേൽക്കോയ്മ കുറച്ചു. <mark>1663-ൽ ഡച്ചുകാർ കൊച്ചി പിടിച്ചെടുത്തതോടെ</mark> കേരളത്തിലെ പോർച്ചുഗീസ് രാഷ്ട്രീയ ആധിപത്യം അവസാനിച്ചുവെന്ന് പൊതുവായി പഠിക്കുന്നു. <a class="cite" href="#s2">[2]</a></p>
+<p>എന്നാൽ ഇന്ത്യയിൽ അവർ ഗോവ, ദാമൻ, ദിയു തുടങ്ങിയ പ്രദേശങ്ങൾ കൈവശം വെച്ചിരുന്നു. <mark>1961 ഡിസംബർ 19</mark> — ഓപ്പറേഷൻ വിജയ് വഴി ഗോവ, ദാമൻ, ദിയു ഇന്ത്യൻ യൂണിയനിൽ ചേർന്നു. <a class="cite" href="#s23">[23]</a></p>
+<div class="facts"><h4>PSC trap</h4><p><b>1663 = കേരളം; 1961 = ഇന്ത്യ.</b> 1498–1961 = 463 വർഷത്തെ പോർച്ചുഗീസ് സാന്നിധ്യം (ഇന്ത്യ മുഴുവൻ 463 വർഷം ഭരിച്ചു എന്നല്ല).</p></div>
+</section>
+<section class="section" id="revision" data-nav="ഒറ്റനോട്ടത്തിൽ — Timeline & Revision">
+<h2>10. ഒറ്റനോട്ടത്തിൽ ഓർത്തുവയ്ക്കാൻ</h2>
+<dl class="timeline">
+<dt>1453</dt><dd><b>കോൺസ്റ്റാന്റിനോപ്പിൾ പതനം</b><small>കടൽമാർഗം അന്വേഷിക്കാനുള്ള പ്രധാന കാരണം.</small></dd>
+<dt>1488</dt><dd><b>ബർത്തലോമിയോ ഡയസ്</b><small>ശുഭപ്രതീക്ഷ മുനമ്പ്.</small></dd>
+<dt>1497</dt><dd>ഗാമ ലിസ്ബണിൽ നിന്ന് പുറപ്പെട്ടു.</dd>
+<dt>1498</dt><dd>ഗാമ കോഴിക്കോട് തീരത്തെത്തി (മേയ് 20).</dd>
+<dt>1500</dt><dd>കബ്രാൾ; വ്യാപാരശാല, കൊച്ചി ബന്ധം.</dd>
+<dt>1501</dt><dd>ജോവോ ഡ നോവ; കണ്ണൂർ വ്യാപാരശാല.</dd>
+<dt>1502</dt><dd>ഗാമയുടെ രണ്ടാം വരവ്.</dd>
+<dt>1503</dt><dd>ഫോർട്ട് മാനുവൽ, കൊച്ചി; പള്ളിപ്പുറം കോട്ട.</dd>
+<dt>1505</dt><dd>അൽമേഡ; സെന്റ് ആഞ്ചലോസ് കോട്ട.</dd>
+<dt>1509</dt><dd>ദിയു; അൽബുക്കർക്ക് അധികാരത്തിൽ.</dd>
+<dt>1510</dt><dd>ഗോവ പിടിച്ചെടുത്തു.</dd>
+<dt>1513</dt><dd>സാമൂതിരി–പോർച്ചുഗീസ് സന്ധി (കണ്ണൂർ).</dd>
+<dt>1523</dt><dd>കോട്ടപ്പുറം കോട്ട.</dd>
+<dt>1524</dt><dd>ഗാമ മൂന്നാം വരവ്; കൊച്ചിയിൽ മരണം.</dd>
+<dt>1530</dt><dd>പോർച്ചുഗീസ് തലസ്ഥാനം കൊച്ചിയിൽ നിന്ന് ഗോവയിലേക്ക്.</dd>
+<dt>1531</dt><dd>ചാലിയം കോട്ട; നുനോ ഡ കുൻഹ.</dd>
+<dt>1540</dt><dd>പൊന്നാനി സന്ധി.</dd>
+<dt>1571</dt><dd>ചാലിയം കോട്ടയുടെ പതനം; കുഞ്ഞാലി III.</dd>
+<dt>1572</dt><dd>മരക്കാർ കോട്ട, പുതുപ്പണം.</dd>
+<dt>1599</dt><dd>ഉദയംപേരൂർ സൂനഹദോസ്.</dd>
+<dt>1600</dt><dd>കുഞ്ഞാലി IV-ന്റെ അന്ത്യം.</dd>
+<dt>1653</dt><dd>കൂനൻ കുരിശ് സത്യം.</dd>
+<dt>1663</dt><dd>ഡച്ചുകാർ കൊച്ചി പിടിച്ചു.</dd>
+<dt>1961</dt><dd>ഓപ്പറേഷൻ വിജയ്; ഇന്ത്യയിലെ അവസാന പോർച്ചുഗീസ് അധീനപ്രദേശങ്ങൾ മോചിതമായി.</dd>
+</dl>
+<h3>വേഗത്തിൽ Revision</h3>
+<div class="memory-grid">
+<div class="memory-card"><b>ഗാമ: 98 · 02 · 24</b><p>ആദ്യ വരവ് — രണ്ടാം വരവ് — വൈസ്രോയി & മരണം.</p></div>
+<div class="memory-card"><b>03 · 05 · 23 · 31</b><p>കൊച്ചി മാനുവൽ — കണ്ണൂർ ആഞ്ചലോസ് — കൊടുങ്ങല്ലൂർ കോട്ടപ്പുറം — ചാലിയം.</p></div>
+<div class="memory-card"><b>13 & 40</b><p>1513 കണ്ണൂർ സന്ധി — 1540 പൊന്നാനി സന്ധി.</p></div>
+<div class="memory-card"><b>71 · 72 · 1600</b><p>ചാലിയം വീണു — മരക്കാർ കോട്ട — കുഞ്ഞാലി IV.</p></div>
+</div>
+<h3>കൂടുതൽ പരിശോധിക്കേണ്ട കൈയെഴുത്ത് വിവരങ്ങൾ</h3>
+<ul><li>സർദാർ കെ. എം. പണിക്കർ ഗാമയുടെ വരവിനെ വാണിജ്യചരിത്രത്തിലെ പുതിയ യുഗമായി വിശേഷിപ്പിച്ചെന്ന കുറിപ്പ്: കൃത്യമായ പേജ്/ഉദ്ധരണി ലഭിക്കാത്തതിനാൽ MCQ ആക്കിയിട്ടില്ല.</li><li>1502-നൊപ്പം കുറിച്ച സ്ഥലപ്പേര് (അഞ്ചദ്വീപ് എന്നാകാം), അൽബുക്കർക്കിന്റെ ഒരു നയത്തിന്റെ കൈയെഴുത്ത്: പൂർണ രൂപം ഉറപ്പില്ല; പരീക്ഷാ വസ്തുതയായി ഇവിടെ നൽകിയിട്ടില്ല.</li><li>“Brother in arms to the King of Portugal” — പുറക്കാട്/ചെമ്പകശ്ശേരി രാജാവിന് ലഭിച്ച ബഹുമതിയായി ഗവേഷണത്തിൽ രേഖപ്പെടുത്തിയിട്ടുണ്ട്. <a class="cite" href="#s24">[24]</a></li></ul>
+<a class="btn primary" href="#quiz">Question bank തുടങ്ങാം →</a>
+</section>
+<section class="section" id="quiz" data-nav="MCQ Question Bank">
+<h2>PSC Practice — Question Bank</h2>
+<p class="muted">ഓരോ ചോദ്യത്തിനും ഉത്തരം തിരഞ്ഞെടുക്കുക. ശരിയായ ഉത്തരവും വിശദീകരണവും ഉടൻ ലഭിക്കും. ഇവ ഈ അധ്യായത്തെ അടിസ്ഥാനമാക്കിയുള്ള മാതൃകാ ചോദ്യങ്ങളാണ്, ഔദ്യോഗിക previous-year ചോദ്യങ്ങളല്ല.</p>
+<div class="quiz-stats"><div class="stat"><b id="qTotal">0</b><span>ചോദ്യങ്ങൾ</span></div><div class="stat"><b id="qAnswered">0</b><span>ചെയ്തത്</span></div><div class="stat"><b id="qCorrect">0</b><span>ശരി</span></div><div class="stat"><b id="qWrong">0</b><span>തെറ്റ്</span></div></div>
+<div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-fill" id="progress"></div></div>
+<div class="quiz-controls"><select id="category" aria-label="ചോദ്യങ്ങളുടെ വിഷയം"><option value="all">എല്ലാ വിഷയങ്ങളും</option></select><select id="mode" aria-label="ചോദ്യങ്ങളുടെ അവസ്ഥ"><option value="all">എല്ലാ ചോദ്യങ്ങളും</option><option value="unanswered">ചെയ്യാത്തത്</option><option value="wrong">തെറ്റിയത് വീണ്ടും</option></select><button class="btn" id="shuffle">Shuffle</button><button class="btn" id="reset">Reset</button></div>
+<div class="qbox" id="question" aria-live="polite"></div>
+<div class="quiz-nav"><button class="btn" id="prev">← മുമ്പത്തെ</button><button class="btn primary" id="next">അടുത്തത് →</button></div>
+<details><summary>ചോദ്യങ്ങൾ തിരഞ്ഞെടുക്കുക / Review</summary><div id="qGrid" class="review-list"></div></details>
+<p id="quizStatus" class="muted" style="font-size:12px;margin:14px 0 0" aria-live="polite">ഉത്തരങ്ങൾ ഈ ബ്രൗസറിൽ സൂക്ഷിക്കുന്നു.</p>
+<noscript>Question bank പ്രവർത്തിക്കാൻ JavaScript അനുവദിക്കുക. പഠനക്കുറിപ്പുകൾ JavaScript ഇല്ലാതെയും വായിക്കാം.</noscript>
+</section>
+<section class="section" id="sources" data-nav="സ്രോതസ്സുകൾ">
+<h2>സ്രോതസ്സുകൾ</h2><p class="muted">കൈയെഴുത്ത് കുറിപ്പുകളോടൊപ്പം പ്രധാനമായും SCERT പാഠപുസ്തകങ്ങൾ, സർവകലാശാലാ പഠനസാമഗ്രികൾ, ഔദ്യോഗിക പൈതൃക സൈറ്റുകൾ എന്നിവ ഉപയോഗിച്ചു. നമ്പറുകളിൽ ക്ലിക്ക് ചെയ്താൽ ബന്ധപ്പെട്ട സ്രോതസ്സ് കാണാം.</p>
+<ol class="source-list">
+<li id="s1"><a href="https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads2/tbookscmq/eng/8/15/Social%20Science%20English_1750269107738_290267374.pdf#page=9" target="_blank" rel="noopener noreferrer">SCERT Kerala, Standard 8 Social Science — Invasion and Resistance</a> (കടൽമാർഗം, സാമൂതിരി, കോട്ട, കുഞ്ഞാലി, സംഭാവനകൾ).</li>
+<li id="s2"><a href="https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/VOL_2_10/SS1_English_2/SS1_English_2.pdf" target="_blank" rel="noopener noreferrer">SCERT Standard 10, Social Science I — Kerala towards Modernity</a> (pp. 151–152).</li>
+<li id="s3"><a href="https://www.cambridge.org/core/books/abs/portuguese-in-india/portuguese-arrival-in-india/8521D0AEA761EE5F772ADEF77D093077" target="_blank" rel="noopener noreferrer">M. N. Pearson, The Portuguese in India — Cambridge University Press</a>; <a href="https://www.cambridge.org/core/books/abs/journal-of-the-first-voyage-of-vasco-da-gama-14971499/vasco-da-gamas-ships-and-their-equipment/20CA2EC613FBFDA01DBEEB144D9944A6" target="_blank" rel="noopener noreferrer">E. G. Ravenstein, Ships and equipment</a>.</li>
+<li id="s4">Kerala Tourism — <a href="https://www.keralatourism.org/destination/kappad-beach-kozhikode/257/" target="_blank" rel="noopener noreferrer">Kappad beach</a>; <a href="https://www.keralatourism.org/malabar/kappad-beach/91" target="_blank" rel="noopener noreferrer">Panthalayani / date distinction</a>.</li>
+<li id="s5"><a href="https://nmk.go.ke/vasco-da-gama-pillar/" target="_blank" rel="noopener noreferrer">National Museums of Kenya — Vasco da Gama Pillar</a>.</li>
+<li id="s6"><a href="https://archaeopresspublishing.com/ojs/index.php/PSAS/article/download/573/971/10859" target="_blank" rel="noopener noreferrer">Proceedings of the Seminar for Arabian Studies (2016) — Ibn Mājid pilot legend</a>.</li>
+<li id="s7"><a href="https://sde.uoc.ac.in/sites/default/files/sde_videos/VIsem_formation_of_kerala_society_and_culture.pdf" target="_blank" rel="noopener noreferrer">University of Calicut — Formation of Kerala Society and Culture, pp. 84–89</a>.</li>
+<li id="s8"><a href="https://eve.fcsh.unl.pt/en/themes-and-facts/1500-fleet-india-chronology" target="_blank" rel="noopener noreferrer">Encyclopaedia of Portuguese Expansion — Cabral's 1500 fleet</a>; <a href="https://eve.fcsh.unl.pt/en/people/antonio-correia-baharem-148788-1566" target="_blank" rel="noopener noreferrer">Aires Correia</a>.</li>
+<li id="s9"><a href="https://www.keralatourism.org/malabar/st-angelos-fort/105" target="_blank" rel="noopener noreferrer">Kerala Tourism — St Angelo Fort and João da Nova</a>.</li>
+<li id="s10"><a href="https://www.keralatourism.org/muziris/historical-sites/pallipuram-fort" target="_blank" rel="noopener noreferrer">Kerala Tourism — Pallippuram Fort</a>; <a href="https://www.keralatourism.org/christianity/christianity-portuguese-forts/13" target="_blank" rel="noopener noreferrer">Portuguese forts</a>.</li>
+<li id="s11"><a href="https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/efemeride-batalha-naval-de-diu-03fev21.aspx" target="_blank" rel="noopener noreferrer">Portuguese Navy Museum — Battle of Diu</a>.</li>
+<li id="s12"><a href="https://egyankosh.ac.in/bitstream/123456789/21746/1/Unit-24.pdf" target="_blank" rel="noopener noreferrer">IGNOU, Oceanic Trade — Portuguese consolidation, Cartaz</a>.</li>
+<li id="s13"><a href="https://www.keralatourism.org/muziris/historical-sites/kottappuram-fort" target="_blank" rel="noopener noreferrer">Kerala Tourism — Kottappuram Fort</a>.</li>
+<li id="s14"><a href="https://www.keralatourism.org/kochi/st-francis-church.php" target="_blank" rel="noopener noreferrer">Kerala Tourism — St Francis Church</a>; <a href="https://www.visitlisboa.com/en/about-turismo-lisboa/associates/jeronimos-monastery" target="_blank" rel="noopener noreferrer">Visit Lisboa — Jerónimos Monastery</a>.</li>
+<li id="s15"><a href="https://www.mappilaheritagelibrary.com/wp-content/uploads/2020/12/CALICUT-THE-INTERNATIONAL-EMPORIUM-OF-MARITIME-TRADE-AND-THE-PORTUGUESE-DURING-THE-SIXTEENTH-CENTURY.pdf" target="_blank" rel="noopener noreferrer">Calicut, the International Emporium of Maritime Trade and the Portuguese during the Sixteenth Century</a>.</li>
+<li id="s16"><a href="https://samagra.kite.kerala.gov.in/files/samagra-resource/uploads/tbookscmq/Class_XI/Islamichistory/IslamicHistory.pdf" target="_blank" rel="noopener noreferrer">SCERT Plus One Islamic History, Unit 7</a>.</li>
+<li id="s17"><a href="https://journal.southindianhistorycongress.org/journals/proceedings/SIHC_2024_42.pdf#page=149" target="_blank" rel="noopener noreferrer">South Indian History Congress, XLII Proceedings (Vol. III)</a>.</li>
+<li id="s18"><a href="https://sde.uoc.ac.in/sites/default/files/sde_videos/SLM-19312-His-%20Kerala%20History%20-I.pdf" target="_blank" rel="noopener noreferrer">University of Calicut, Kerala History I — Tuhfat al-Mujahidin</a>; <a href="https://psmocollege.ac.in/tuhfat-al-mujahidin/" target="_blank" rel="noopener noreferrer">PSMO College</a>.</li>
+<li id="s19"><a href="https://www.keralatourism.org/destination/mattancherry-palace-kochi/178/" target="_blank" rel="noopener noreferrer">Kerala Tourism — Mattancherry Palace</a>; <a href="https://www.keralatourism.org/kochi/dutch-palace-mattancherry.php" target="_blank" rel="noopener noreferrer">alternate official date</a>.</li>
+<li id="s20"><a href="https://www.gsjayasree.com/wp-content/uploads/2022/07/RK-Jayasree-Monograph.pdf#page=42" target="_blank" rel="noopener noreferrer">R. K. Jayasree — Missionary history / early seminary</a>; <a href="https://www.keralatourism.org/muziris/religious-sites/vypeekotta-seminary" target="_blank" rel="noopener noreferrer">Vypeekotta Seminary</a>; <a href="https://www.keralatourism.org/faq/does-kerala-still-retain-the-portuguese-influence" target="_blank" rel="noopener noreferrer">Portuguese influence</a>.</li>
+<li id="s21"><a href="https://www.keralatourism.org/christianity/synod-udayamperoor/60" target="_blank" rel="noopener noreferrer">Kerala Tourism — Synod of Diamper</a>.</li>
+<li id="s22"><a href="https://www.keralatourism.org/christianity/koonan-kurishu-sathyam/14" target="_blank" rel="noopener noreferrer">Kerala Tourism — Coonan Cross Oath</a>.</li>
+<li id="s23"><a href="https://dip.goa.gov.in/history-of-goa/" target="_blank" rel="noopener noreferrer">Government of Goa — History of Goa</a>.</li>
+<li id="s24"><a href="https://heritageuniversityofkerala.com/JournalPDF/Volume9/12.pdf" target="_blank" rel="noopener noreferrer">Heritage: Journal of Multidisciplinary Studies in Archaeology, 9 (2021–22)</a>.</li>
+<li id="s25"><a href="https://tamilnaducareerservices.tn.gov.in/asset/docs/course_pdf/190120662.pdf" target="_blank" rel="noopener noreferrer">Tamil Nadu Government career services — Advent of Europeans</a>; <a href="https://brill.com/view/journals/arwh/5/1/article-p113_6.pdf" target="_blank" rel="noopener noreferrer">Asian Review of World Histories — settlement and intermarriage</a>.</li>
+<li id="s26"><a href="https://eve.fcsh.unl.pt/en/places/calicute" target="_blank" rel="noopener noreferrer">Encyclopaedia of Portuguese Expansion — Calicut</a>.</li>
+<li id="s27"><a href="https://exploration.marinersmuseum.org/subject/vasco-da-gama/" target="_blank" rel="noopener noreferrer">The Mariners' Museum — Vasco da Gama</a>.</li>
+<li id="s28"><a href="https://discovery.ucl.ac.uk/id/eprint/10118027/1/Biedermann%20ORE%20Estado%20da%20India%202020.pdf" target="_blank" rel="noopener noreferrer">Oxford Research Encyclopedia of Asian History — The Portuguese Estado da Índia (Empire in Asia)</a>.</li>
+</ol>
+</section>
+</div></div></div>
+<footer class="foot">Studyroom · A little progress every day. <a href="#top">↑ മുകളിലേക്ക്</a></footer>
+<script>
+// Question data: category, stem, correct answer, three plausible alternatives, explanation, source.
+const raw = [
+["വരവും യാത്രയും","കോൺസ്റ്റാന്റിനോപ്പിൾ ഓട്ടോമൻ തുർക്കികൾ കീഴടക്കിയ വർഷം?","1453","1488","1497","1498","1453-ലെ പതനം യൂറോപ്യരുടെ പകരം വ്യാപാരമാർഗ അന്വേഷണത്തെ ശക്തിപ്പെടുത്തി.",1],
+["വരവും യാത്രയും","ശുഭപ്രതീക്ഷാമുനമ്പ് ചുറ്റിയ ആദ്യകാല പോർച്ചുഗീസ് നാവികൻ?","ബർത്തലോമിയോ ഡയസ്","വാസ്കോഡ ഗാമ","കബ്രാൾ","ജോവോ ഡ നോവ","1488-ൽ ഡയസ് ആഫ്രിക്കയുടെ തെക്കേ മുനമ്പ് ചുറ്റി.",3],
+["വരവും യാത്രയും","ഗാമ ഇന്ത്യയിലേക്കുള്ള ആദ്യയാത്ര ആരംഭിച്ചത് ഏത് വർഷം?","1497","1488","1498","1500","1497-ൽ ലിസ്ബണിൽനിന്ന് പുറപ്പെട്ടു; 1498-ൽ കേരളത്തിലെത്തി.",3],
+["വരവും യാത്രയും","ഗാമയുടെ ആദ്യ ഇന്ത്യായാത്രയ്ക്ക് പിന്തുണ നൽകിയ രാജാവ്?","മാനുവൽ I","ജോൺ III","ഹെൻറി VIII","ചാൾസ് V","പോർച്ചുഗലിലെ മാനുവൽ ഒന്നാമന്റെ ഭരണകാലത്തായിരുന്നു യാത്ര.",3],
+["വരവും യാത്രയും","വാസ്കോഡ ഗാമ കോഴിക്കോട് തീരത്തെത്തിയതായി പൊതുവെ അംഗീകരിക്കുന്ന തീയതി?","1498 മേയ് 20","1498 മേയ് 8","1497 ജൂലൈ 8","1502 മേയ് 20","Cambridge ചരിത്രഗ്രന്ഥവും കേരള ടൂറിസത്തിന്റെ പ്രധാന പേജും മേയ് 20 രേഖപ്പെടുത്തുന്നു.",3],
+["വരവും യാത്രയും","SCERT പ്രകാരം ഗാമ ആദ്യമായി കേരളത്തിലെത്തിയ പ്രശസ്ത സ്ഥലം?","കാപ്പാട്","കൊല്ലം","കണ്ണൂർ","മാഹി","കാപ്പാട് കോഴിക്കോട് ജില്ലയിലാണ്.",1],
+["വരവും യാത്രയും","ഗാമയുടെ പ്രധാന കപ്പൽ ഏത്?","സാവോ ഗബ്രിയേൽ","സാവോ റഫായേൽ","ബെറിയോ","സാന്റ മരിയ","São Gabriel ഗാമയുടെ flagship ആയിരുന്നു.",3],
+["വരവും യാത്രയും","ഗാമയുടെ കപ്പലുകളിൽ ഉൾപ്പെടാത്തത്?","സാന്റ മരിയ","സാവോ ഗബ്രിയേൽ","സാവോ റഫായേൽ","ബെറിയോ","മൂന്ന് പ്രധാന കപ്പലുകൾ ഗബ്രിയേൽ, റഫായേൽ, ബെറിയോ എന്നിവയാണ്.",1],
+["വരവും യാത്രയും","പ്രശസ്ത വാസ്കോഡ ഗാമ പദ്രാവോ സ്തംഭം എവിടെയാണ്?","മാലിന്ദി, കെനിയ","മൊസാംബിക്ക്","ലിസ്ബൺ","കാപ്പാട്","കെനിയയിലെ മാലിന്ദിയിൽ സ്ഥിതി ചെയ്യുന്ന സംരക്ഷിത സ്മാരകമാണിത്.",5],
+["വരവും യാത്രയും","ഗാമ ആഫ്രിക്ക ചുറ്റി ഇന്ത്യയിലേക്കെത്തിയ ശരിയായ പൊതുമാർഗം?","ലിസ്ബൺ → ശുഭപ്രതീക്ഷാമുനമ്പ് → മാലിന്ദി → കോഴിക്കോട്","ലിസ്ബൺ → മാലിന്ദി → ശുഭപ്രതീക്ഷാമുനമ്പ് → കോഴിക്കോട്","ലിസ്ബൺ → സൂയസ് കനാൽ → കോഴിക്കോട്","ലിസ്ബൺ → പസഫിക് സമുദ്രം → കോഴിക്കോട്","അറ്റ്ലാന്റിക് വഴി ആഫ്രിക്ക ചുറ്റി ഇന്ത്യൻ മഹാസമുദ്രത്തിലേക്കാണ് യാത്ര.",1],
+["വരവും യാത്രയും","പോർച്ചുഗീസുകാരുടെ പ്രധാന വ്യാപാരലക്ഷ്യം എന്തായിരുന്നു?","സുഗന്ധവ്യഞ്ജന വ്യാപാരത്തിൽ നേരിട്ടുള്ള നിയന്ത്രണം","കേരളത്തിൽ റെയിൽവേ സ്ഥാപിക്കൽ","തേയില വ്യവസായം ആരംഭിക്കൽ","ഭൂനികുതി പൂർണമായി ഒഴിവാക്കൽ","കുരുമുളക് അടക്കമുള്ള സുഗന്ധവ്യഞ്ജനങ്ങളുടെ വ്യാപാരമാണ് മുഖ്യലക്ഷ്യം.",12],
+["കേരളവും വ്യാപാരവും","ഗാമ കേരളത്തിലെത്തിയപ്പോൾ കോഴിക്കോട് ഭരിച്ചിരുന്നത്?","സാമൂതിരി","കോലത്തിരി","കൊച്ചി രാജാവ്","വേണാട് രാജാവ്","കോഴിക്കോട് സാമൂതിരിയുടെ ഭരണത്തിലായിരുന്നു.",1],
+["കേരളവും വ്യാപാരവും","സാമൂതിരി പോർച്ചുഗീസുകാരുടെ ഏത് ആവശ്യം നിരസിച്ചു?","അറബ് വ്യാപാരികളെ പുറത്താക്കി വ്യാപാരകുത്തക നൽകുക","കുരുമുളക് കൃഷി തുടങ്ങുക","യൂറോപ്പിലേക്കുള്ള കപ്പൽയാത്ര നിരോധിക്കുക","കണ്ണൂരിലെ രാജാവിനെ മാറ്റുക","നിലവിലുള്ള വ്യാപാരികളെ ഒഴിവാക്കി പ്രത്യേക അവകാശം നൽകണമെന്ന ആവശ്യം നിരസിച്ചു.",1],
+["കേരളവും വ്യാപാരവും","ഗാമയ്ക്ക് കണ്ണൂരിൽ വ്യാപാരാനുമതി നൽകിയ ഭരണാധികാരി?","കോലത്തിരി","സാമൂതിരി","കൊച്ചി രാജാവ്","വേണാട് രാജാവ്","കോലത്തുനാട്ടിലെ കോലത്തിരിയായിരുന്നു ഭരണാധികാരി.",1],
+["കേരളവും വ്യാപാരവും","സാമൂതിരിയുടെ എതിരാളിയായ ഏത് കേരളരാജ്യവുമായി പോർച്ചുഗീസുകാർ പ്രധാന സഖ്യം സ്ഥാപിച്ചു?","കൊച്ചി","മൈസൂർ","തിരുവിതാംകൂർ","ആറ്റിങ്ങൽ","കൊച്ചി–കോഴിക്കോട് മത്സരത്തെ പോർച്ചുഗീസുകാർ പ്രയോജനപ്പെടുത്തി.",2],
+["കേരളവും വ്യാപാരവും","1500-ൽ പോർച്ചുഗീസ് ഇന്ത്യാ ദൗത്യത്തിന് നേതൃത്വം നൽകിയതാര്?","പെഡ്രോ അൽവാരിസ് കബ്രാൾ","നുനോ ഡ കുൻഹ","അൽമേഡ","ജോവോ ഡ നോവ","ഗാമയ്ക്കുശേഷം വന്ന കബ്രാൾ 1500-ൽ ഇന്ത്യയിലെത്തി.",8],
+["കേരളവും വ്യാപാരവും","കബ്രാളിന്റെ 1500-ലെ യാത്രയുമായി ബന്ധപ്പെട്ട മറ്റൊരു രാജ്യം?","ബ്രസീൽ","ജപ്പാൻ","ഓസ്‌ട്രേലിയ","കാനഡ","ഇന്ത്യയിലേക്കുള്ള യാത്രയ്ക്കിടെയാണ് കബ്രാൾ ബ്രസീൽ തീരത്തെത്തിയത്.",8],
+["കേരളവും വ്യാപാരവും","കബ്രാളിന്റെ കോഴിക്കോട് വ്യാപാര പ്രതിനിധി ആരായിരുന്നു?","ഐറിസ് ഡി കൊറിയ","മാനുവൽ I","നുനോ ഡ കുൻഹ","അലക്സിസ് ഡി മെനസിസ്","Aires de Correia ആയിരുന്നു കബ്രാൾ ദൗത്യത്തിലെ factor.",8],
+["കേരളവും വ്യാപാരവും","1501-ൽ കണ്ണൂരിൽ വ്യാപാരശാലയുമായി ബന്ധപ്പെട്ട പോർച്ചുഗീസ് നാവികൻ?","ജോവോ ഡ നോവ","വാസ്കോഡ ഗാമ","ബർത്തലോമിയോ ഡയസ്","അൽബുക്കർക്ക്","കേരള ടൂറിസം കണ്ണൂരിലെ വ്യാപാരശാല ജോവോ ഡ നോവയുമായി ബന്ധിപ്പിക്കുന്നു.",9],
+["വരവും യാത്രയും","ഗാമയുടെ രണ്ടാം ഇന്ത്യാ വരവ് ഏത് വർഷം?","1502","1500","1505","1524","ഗാമയുടെ മൂന്ന് വരവുകൾ 1498, 1502, 1524.",7],
+["വരവും യാത്രയും","വാസ്കോഡ ഗാമയുടെ ഇന്ത്യാ വരവുകളുടെ ശരിയായ ക്രമം?","1498, 1502, 1524","1497, 1500, 1524","1498, 1505, 1531","1500, 1502, 1523","ആദ്യ വരവ് 1498; രണ്ടാം 1502; മൂന്നാം 1524.",7],
+["കോട്ടകളും ഭരണവും","SCERT പ്രകാരം ഇന്ത്യയിലെ ആദ്യ യൂറോപ്യൻ കോട്ട?","ഫോർട്ട് മാനുവൽ","സെന്റ് ആഞ്ചലോസ്","ചാലിയം കോട്ട","കോട്ടപ്പുറം കോട്ട","1503-ൽ കൊച്ചിയിൽ ഫോർട്ട് മാനുവൽ സ്ഥാപിച്ചു.",1],
+["കോട്ടകളും ഭരണവും","പള്ളിപ്പുറം കോട്ട സ്ഥിതി ചെയ്യുന്നത് എവിടെ?","വൈപ്പിൻ","വടകര","കണ്ണൂർ","ചാലിയം","വൈപ്പിൻ ദ്വീപിലെ ആയക്കോട്ട എന്നറിയപ്പെടുന്ന സ്മാരകം.",10],
+["കോട്ടകളും ഭരണവും","ആയക്കോട്ട എന്ന പേരിൽ അറിയപ്പെടുന്ന കോട്ട?","പള്ളിപ്പുറം കോട്ട","കോട്ടപ്പുറം കോട്ട","ചാലിയം കോട്ട","സെന്റ് ആഞ്ചലോസ് കോട്ട","പള്ളിപ്പുറത്തെ കോട്ടയ്ക്ക് ആയക്കോട്ട / അലിക്കോട്ട എന്നും പേരുണ്ട്.",10],
+["കോട്ടകളും ഭരണവും","ഇന്ത്യയിലെ ആദ്യ പോർച്ചുഗീസ് വൈസ്രോയി?","ഫ്രാൻസിസ്കോ ഡി അൽമേഡ","അൽഫോൻസോ ഡി അൽബുക്കർക്ക്","കബ്രാൾ","നുനോ ഡ കുൻഹ","1505–1509 കാലത്ത് അൽമേഡ വൈസ്രോയിയായിരുന്നു.",9],
+["കോട്ടകളും ഭരണവും","നീലജല നയവുമായി ബന്ധപ്പെട്ട ഭരണാധികാരി?","അൽമേഡ","അൽബുക്കർക്ക്","കബ്രാൾ","ഗാമ","സമുദ്ര മേൽക്കോയ്മയ്ക്ക് അൽമേഡ പ്രാധാന്യം നൽകി.",25],
+["കോട്ടകളും ഭരണവും","സെന്റ് ആഞ്ചലോസ് കോട്ട നിർമിച്ചത് ആരുടെ കാലത്ത്?","അൽമേഡ","അൽബുക്കർക്ക്","നുനോ ഡ കുൻഹ","കബ്രാൾ","1505-ൽ ആദ്യ വൈസ്രോയി അൽമേഡ കണ്ണൂരിൽ കോട്ട നിർമിച്ചു.",9],
+["കോട്ടകളും ഭരണവും","സെന്റ് ആഞ്ചലോസ് കോട്ട നിർമിച്ച വർഷം?","1505","1503","1509","1531","കണ്ണൂർ കോട്ട 1505-ൽ നിർമിച്ചു.",9],
+["കോട്ടകളും ഭരണവും","ദിയു നാവികയുദ്ധം നടന്ന വർഷം?","1509","1505","1510","1571","അൽമേഡയുടെ കാലത്തെ 1509 ദിയു യുദ്ധം സമുദ്ര മേൽക്കോയ്മയെ ശക്തിപ്പെടുത്തി.",11],
+["കോട്ടകളും ഭരണവും","ഇന്ത്യയിലെ പോർച്ചുഗീസ് സാമ്രാജ്യത്തിന്റെ സ്ഥാപകനായി അറിയപ്പെടുന്നത്?","അൽഫോൻസോ ഡി അൽബുക്കർക്ക്","അൽമേഡ","ഗാമ","കബ്രാൾ","ഗോവ പിടിച്ചതും സ്ഥിരമായ പോർച്ചുഗീസ് ഭരണകേന്ദ്രം സ്ഥാപിച്ചതും അൽബുക്കർക്കിനെ ബന്ധിപ്പിക്കുന്നു.",12],
+["കോട്ടകളും ഭരണവും","അൽബുക്കർക്ക് ഗോവ പിടിച്ചെടുത്ത വർഷം?","1510","1509","1513","1531","1510-ൽ ബിജാപൂർ സുൽത്താനിൽ നിന്ന് ഗോവ പിടിച്ചു.",12],
+["കോട്ടകളും ഭരണവും","കാർട്ടാസ് സമ്പ്രദായം എന്തുമായി ബന്ധപ്പെട്ടതാണ്?","സമുദ്രവ്യാപാര പാസ്","കരമാർഗ ഭൂനികുതി","രാജകീയ വിവാഹം","മതസഭാ സമ്മേളനം","പോർച്ചുഗീസ് അധികാരികൾ നൽകിയ വ്യാപാരക്കപ്പലുകളുടെ കടൽയാത്രാ അനുമതിപത്രം.",12],
+["കോട്ടകളും ഭരണവും","സാമൂതിരി–പോർച്ചുഗീസ് 1513-ലെ സന്ധിയുമായി ബന്ധമുള്ളത്?","അൽബുക്കർക്ക്","അൽമേഡ","കബ്രാൾ","കുഞ്ഞാലി IV","1513-ൽ സാമൂതിരിയുമായി അൽബുക്കർക്ക് സന്ധി ചെയ്തു.",7],
+["വരവും യാത്രയും","ഗാമ മൂന്നാം തവണ ഇന്ത്യയിലെത്തിയത് ഏത് ചുമതലയിൽ?","വൈസ്രോയി","വ്യാപാരശാല ജീവനക്കാരൻ","മിഷനറി","ഡച്ച് ഗവർണർ","1524-ൽ പോർച്ചുഗീസ് വൈസ്രോയിയായി വന്നു.",7],
+["വരവും യാത്രയും","വാസ്കോഡ ഗാമ മരിച്ചത് ഏത് വർഷം?","1524","1502","1510","1531","മൂന്നാം വരവിൽ 1524-ൽ കൊച്ചിയിൽ മരിച്ചു.",14],
+["വരവും യാത്രയും","ഗാമയെ ആദ്യം അടക്കം ചെയ്ത പള്ളി?","സെന്റ് ഫ്രാൻസിസ് പള്ളി, കൊച്ചി","സെന്റ് ആഞ്ചലോസ് ചാപ്പൽ","മട്ടാഞ്ചേരി സിനഗോഗ്","ഉദയംപേരൂർ പള്ളി","കൊച്ചിയിലെ St Francis Church ആണ് ആദ്യ ശവസംസ്കാരസ്ഥലം.",14],
+["വരവും യാത്രയും","ഇപ്പോൾ വാസ്കോഡ ഗാമയുടെ ശവകുടീരം സ്ഥിതി ചെയ്യുന്നത്?","ജെറോണിമോസ് മഠം, ലിസ്ബൺ","മാലിന്ദി മ്യൂസിയം","സെന്റ് ആഞ്ചലോസ് കോട്ട","പള്ളിപ്പുറം കോട്ട","ജെറോണിമോസ് മഠം ഇന്നത്തെ ശവകുടീരത്തിന്റെ സ്ഥാനം.",14],
+["കോട്ടകളും ഭരണവും","കൊടുങ്ങല്ലൂർ കോട്ട എന്നറിയപ്പെടുന്നത്?","കോട്ടപ്പുറം കോട്ട","ചാലിയം കോട്ട","ഫോർട്ട് മാനുവൽ","മരക്കാർ കോട്ട","1523-ൽ പോർച്ചുഗീസുകാർ കോട്ടപ്പുറം കോട്ട നിർമിച്ചു.",13],
+["കോട്ടകളും ഭരണവും","ചാലിയം കോട്ട നിർമിച്ച വർഷം?","1531","1571","1505","1523","1531 നിർമ്മാണം; 1571 പതനം.",15],
+["കോട്ടകളും ഭരണവും","ചാലിയം കോട്ട നിർമിച്ചപ്പോൾ പോർച്ചുഗീസ് ഗവർണർ?","നുനോ ഡ കുൻഹ","അൽമേഡ","അൽബുക്കർക്ക്","ജോവോ ഡ നോവ","ചാലിയം കോട്ട 1531-ൽ നുനോ ഡ കുൻഹയുടെ ഭരണകാലത്ത് നിർമിച്ചു.",15],
+["കോട്ടകളും ഭരണവും","പൊന്നാനി സന്ധി നടന്ന വർഷം?","1540","1513","1531","1571","1540-ലെ സാമൂതിരി–പോർച്ചുഗീസ് സന്ധി പൊന്നാനിയുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു.",15],
+["മരക്കാർമാരും പ്രതിരോധവും","കുഞ്ഞാലി മരക്കാർ എന്നത് എന്താണ്?","സാമൂതിരിയുടെ നാവിക മേധാവിയുടെ സ്ഥാനപ്പേര്","കൊച്ചി രാജാവിന്റെ സ്ഥാനപ്പേര്","പോർച്ചുഗീസ് ഗവർണർ","ഡച്ച് സൈനികപദവി","നാല് പ്രമുഖ നാവികമേധാവികൾ ഈ സ്ഥാനപ്പേര് വഹിച്ചു.",1],
+["മരക്കാർമാരും പ്രതിരോധവും","പ്രധാന കുഞ്ഞാലി മരക്കാർമാർ എത്ര പേർ?","നാല്","രണ്ട്","മൂന്ന്","അഞ്ച്","SCERT നാല് കുഞ്ഞാലി മരക്കാർമാരെ പരാമർശിക്കുന്നു.",1],
+["മരക്കാർമാരും പ്രതിരോധവും","മൂന്നാം കുഞ്ഞാലി മരക്കാർ എന്നറിയപ്പെടുന്ന വ്യക്തി?","പട്ടു മരക്കാർ","കുട്ടി പോക്കർ","മുഹമ്മദ് അലി","കുട്ടി അലി","പട്ടു മരക്കാർ ചാലിയം വിജയത്തിന്റെ പശ്ചാത്തലത്തിൽ കുഞ്ഞാലി III ആയി പ്രശസ്തനായി.",16],
+["മരക്കാർമാരും പ്രതിരോധവും","ചാലിയം കോട്ട തിരിച്ചുപിടിക്കലുമായി ബന്ധപ്പെട്ട കുഞ്ഞാലി?","കുഞ്ഞാലി III","കുഞ്ഞാലി I","കുഞ്ഞാലി II","കുഞ്ഞാലി IV","മൂന്നാം കുഞ്ഞാലി സാമൂതിരിയുടെ ചാലിയം വിജയത്തിൽ നിർണായക പങ്കുവഹിച്ചു.",2],
+["മരക്കാർമാരും പ്രതിരോധവും","ചാലിയം കോട്ട പോർച്ചുഗീസുകാരിൽ നിന്ന് തിരിച്ചുപിടിച്ച വർഷം?","1571","1531","1540","1600","1531-ൽ നിർമിച്ചു; 1571-ൽ വീണു.",18],
+["മരക്കാർമാരും പ്രതിരോധവും","മരക്കാർ കോട്ട സ്ഥിതി ചെയ്തിരുന്ന പ്രദേശം?","പുതുപ്പണം, വടകര","കാപ്പാട്","കൊടുങ്ങല്ലൂർ","മട്ടാഞ്ചേരി","പുതുപ്പണത്തായിരുന്നു കുഞ്ഞാലി മരക്കാർമാരുടെ പ്രധാന ആസ്ഥാനം.",2],
+["മരക്കാർമാരും പ്രതിരോധവും","ഫത്ഹുൽ മുബീൻ രചിച്ചത്?","ഖാസി മുഹമ്മദ്","സൈനുദ്ദീൻ മഖ്ദൂം II","കെ. എം. പണിക്കർ","മെനസിസ്","ചാലിയം വിജയത്തെപ്പറ്റിയുള്ള അറബി കവിതയാണ് ഖാസി മുഹമ്മദിന്റെ ഫത്ഹുൽ മുബീൻ.",2],
+["മരക്കാർമാരും പ്രതിരോധവും","തുഹ്ഫത്തുൽ മുജാഹിദീൻ രചിച്ചത്?","സൈനുദ്ദീൻ മഖ്ദൂം II","ഖാസി മുഹമ്മദ്","പട്ടു മരക്കാർ","കബ്രാൾ","പോർച്ചുഗീസ് അധിനിവേശത്തെയും മലബാർ പ്രതിരോധത്തെയും വിവരിക്കുന്ന കൃതി.",18],
+["മരക്കാർമാരും പ്രതിരോധവും","തുഹ്ഫത്തുൽ മുജാഹിദീൻ സമർപ്പിക്കപ്പെട്ട ഭരണാധികാരി?","അലി ആദിൽ ഷാ","സാമൂതിരി","മാനുവൽ I","കോലത്തിരി","ബിജാപൂർ സുൽത്താനായ അലി ആദിൽ ഷായ്ക്കാണ് സമർപ്പിച്ചത്.",18],
+["മരക്കാർമാരും പ്രതിരോധവും","ഫത്ഹുൽ മുബീൻ ഏത് സംഭവത്തെപ്പറ്റിയാണ്?","ചാലിയം കോട്ടയുടെ വിജയം","ദിയു നാവികയുദ്ധം","ഗോവയുടെ വിമോചനം","പൊന്നാനി സന്ധി","1571-ലെ ചാലിയം വിജയത്തെ പ്രകീർത്തിക്കുന്നു.",2],
+["മരക്കാർമാരും പ്രതിരോധവും","പോർച്ചുഗീസുകാർ ഗോവയിൽ വധിച്ച കുഞ്ഞാലി?","കുഞ്ഞാലി IV","കുഞ്ഞാലി I","കുഞ്ഞാലി II","കുഞ്ഞാലി III","സാമൂതിരിയുമായുള്ള ബന്ധം വഷളായശേഷം നാലാം കുഞ്ഞാലി പോർച്ചുഗീസുകാരുടെ കയ്യിലായി.",1],
+["സംഭാവനകളും അന്ത്യവും","മട്ടാഞ്ചേരി കൊട്ടാരം ആരാണ് നിർമിച്ചത്?","പോർച്ചുഗീസുകാർ","ഡച്ചുകാർ","ബ്രിട്ടീഷുകാർ","ഫ്രഞ്ചുകാർ","പോർച്ചുഗീസുകാർ നിർമിക്കുകയും ഡച്ചുകാർ പിന്നീട് പുതുക്കുകയും ചെയ്തു.",19],
+["സംഭാവനകളും അന്ത്യവും","മട്ടാഞ്ചേരി കൊട്ടാരം നിർമിച്ചുനൽകിയത് ഏത് കൊച്ചി രാജാവിന്?","വീര കേരളവർമ്മ","ശക്തൻ തമ്പുരാൻ","മാർത്താണ്ഡവർമ്മ","ധർമ്മരാജ","വീര കേരളവർമ്മയ്ക്കാണ് കൊട്ടാരം സമ്മാനിച്ചത്.",19],
+["സംഭാവനകളും അന്ത്യവും","പോർച്ചുഗീസ് ബന്ധത്തിലൂടെ കേരളത്തിൽ പ്രചാരം നേടിയ വിളകളുടെ കൂട്ടം?","കശുമാവ്, പപ്പായ, കൈതച്ചക്ക","നെല്ല്, തെങ്ങ്, കുരുമുളക്","തേങ്ങ, ഏലം, ഇഞ്ചി","നെല്ല്, റബ്ബർ, ചായ","SCERT കശുമാവ്, പപ്പായ, പേരയ്ക്ക, കൈതച്ചക്ക എന്നിവ പരാമർശിക്കുന്നു.",1],
+["സംഭാവനകളും അന്ത്യവും","പോർച്ചുഗീസ് സ്വാധീനവുമായി SCERT ബന്ധിപ്പിക്കുന്ന കലാരൂപം?","ചവിട്ടുനാടകം","കഥകളി","തെയ്യം","ഓട്ടൻതുള്ളൽ","ചവിട്ടുനാടകത്തിന്റെ പ്രചാരം പോർച്ചുഗീസ് സമ്പർക്കവുമായി ബന്ധപ്പെടുത്തിയിട്ടുണ്ട്.",1],
+["സംഭാവനകളും അന്ത്യവും","ഉദയംപേരൂർ സൂനഹദോസ് നടന്ന വർഷം?","1599","1600","1653","1663","1599-ലെ Synod of Diamper.",21],
+["സംഭാവനകളും അന്ത്യവും","ഉദയംപേരൂർ സൂനഹദോസിന് നേതൃത്വം നൽകിയത്?","അലക്സിസ് ഡി മെനസിസ്","അൽമേഡ","സൈനുദ്ദീൻ മഖ്ദൂം","ജോവോ ഡ നോവ","ഗോവ ആർച്ച് ബിഷപ്പായ മെനസിസ് സഭാസമ്മേളനത്തിന് നേതൃത്വം നൽകി.",21],
+["സംഭാവനകളും അന്ത്യവും","കൂനൻ കുരിശ് സത്യം നടന്ന വർഷം?","1653","1599","1600","1663","1653-ൽ മട്ടാഞ്ചേരിയിൽ സഭാനിയന്ത്രണത്തിനെതിരെ പ്രതിഷേധം നടന്നു.",22],
+["സംഭാവനകളും അന്ത്യവും","കേരളത്തിലെ പോർച്ചുഗീസ് ആധിപത്യത്തിന് നിർണായക അന്ത്യം കുറിച്ച വർഷം?","1663","1653","1741","1961","1663-ൽ ഡച്ചുകാർ കൊച്ചി പിടിച്ചെടുത്തു.",2],
+["സംഭാവനകളും അന്ത്യവും","ഗോവ, ദാമൻ, ദിയു ഇന്ത്യയോട് ചേർന്ന വർഷം?","1961","1947","1950","1956","1961 ഡിസംബർ 19-ന് അവസാന പ്രധാന പോർച്ചുഗീസ് അധീനപ്രദേശങ്ങൾ ഇന്ത്യയോട് ചേർന്നു.",23],
+["സംഭാവനകളും അന്ത്യവും","ഗോവ വിമോചനവുമായി ബന്ധപ്പെട്ട സൈനിക നടപടി?","ഓപ്പറേഷൻ വിജയ്","ഓപ്പറേഷൻ പോളോ","ഓപ്പറേഷൻ മേഘദൂത്","ഓപ്പറേഷൻ കാക്ടസ്","1961-ലെ ഗോവ വിമോചനത്തിന്റെ പേര് ഓപ്പറേഷൻ വിജയ്.",23],
+["കോട്ടകളും ഭരണവും","പോർച്ചുഗീസ് ഇന്ത്യയുടെ തലസ്ഥാനം കൊച്ചിയിൽ നിന്ന് ഗോവയിലേക്ക് മാറ്റിയത് ആരാണ്?","നുനോ ഡ കുൻഹ","അൽമേഡ","അൽബുക്കർക്ക്","ഗാമ","1530-ൽ നുനോ ഡ കുൻഹ തലസ്ഥാനം മാറ്റി.",28],
+["കോട്ടകളും ഭരണവും","പോർച്ചുഗീസ് തലസ്ഥാനം കൊച്ചിയിൽ നിന്ന് ഗോവയിലേക്ക് മാറ്റിയ വർഷം?","1530","1510","1524","1540","1510-ൽ ഗോവ പിടിച്ചു; 1530-ൽ ഭരണകേന്ദ്രം മാറ്റി.",28],
+["കോട്ടകളും ഭരണവും","മിശ്രവിവാഹ നയം പ്രോത്സാഹിപ്പിച്ച പോർച്ചുഗീസ് ഭരണാധികാരി?","അൽബുക്കർക്ക്","അൽമേഡ","കബ്രാൾ","നുനോ ഡ കുൻഹ","അൽബുക്കർക്ക് സ്ഥിരതാമസ സമൂഹം സൃഷ്ടിക്കാൻ മിശ്രവിവാഹം പ്രോത്സാഹിപ്പിച്ചു.",25],
+["വരവും യാത്രയും","വാസ്കോഡ ഗാമ മരിച്ച തീയതി?","1524 ഡിസംബർ 24","1524 മേയ് 20","1502 ഡിസംബർ 24","1539 ഡിസംബർ 24","മൂന്നാം വരവിൽ കൊച്ചിയിൽ 1524 ഡിസംബർ 24-ന് മരിച്ചു.",27],
+["കോട്ടകളും ഭരണവും","1510-ലെ കോഴിക്കോട് പോർച്ചുഗീസ് ദൗത്യവുമായി ബന്ധപ്പെട്ട മാർഷൽ?","ഫെർണാണ്ടോ കുട്ടിനോ","ജോവോ ഡ നോവ","ഐറിസ് ഡി കൊറിയ","ബർത്തലോമിയോ ഡയസ്","അൽബുക്കർക്കിന്റെ കാലത്തെ കോഴിക്കോട് ദൗത്യത്തിന് മാർഷൽ കുട്ടിനോ നേതൃത്വം നൽകി.",26],
+["Mixed / PSC Model","ശരിയായ കാലക്രമം തിരഞ്ഞെടുക്കുക.","ഡയസ് → ഗാമ → കബ്രാൾ → അൽമേഡ","കബ്രാൾ → ഡയസ് → ഗാമ → അൽമേഡ","ഗാമ → ഡയസ് → അൽമേഡ → കബ്രാൾ","അൽമേഡ → ഗാമ → ഡയസ് → കബ്രാൾ","1488 → 1498 → 1500 → 1505.",3],
+["Mixed / PSC Model","കോട്ടകളുടെ ശരിയായ കാലക്രമം?","ഫോർട്ട് മാനുവൽ → സെന്റ് ആഞ്ചലോസ് → കോട്ടപ്പുറം → ചാലിയം","കോട്ടപ്പുറം → ചാലിയം → ഫോർട്ട് മാനുവൽ → സെന്റ് ആഞ്ചലോസ്","ചാലിയം → സെന്റ് ആഞ്ചലോസ് → കോട്ടപ്പുറം → ഫോർട്ട് മാനുവൽ","സെന്റ് ആഞ്ചലോസ് → ഫോർട്ട് മാനുവൽ → ചാലിയം → കോട്ടപ്പുറം","1503, 1505, 1523, 1531 എന്ന ക്രമം.",13],
+["Mixed / PSC Model","തെറ്റായ ജോഡി കണ്ടെത്തുക.","കുഞ്ഞാലി IV — ചാലിയം കോട്ട തിരിച്ചുപിടിച്ചു","അൽമേഡ — നീലജല നയം","അൽബുക്കർക്ക് — ഗോവ","ഖാസി മുഹമ്മദ് — ഫത്ഹുൽ മുബീൻ","ചാലിയം കോട്ട തിരിച്ചുപിടിച്ചത് III-ന്റെ കാലത്താണ്; IV ഗോവയിൽ വധിക്കപ്പെട്ടു.",2],
+["Mixed / PSC Model","ശരിയായ പ്രസ്താവനകൾ തിരഞ്ഞെടുക്കുക: 1. സാമൂതിരി വ്യാപാരകുത്തക നിരസിച്ചു. 2. കോലത്തിരി ഗാമയ്ക്ക് വ്യാപാരാനുമതി നൽകി.","1 ഉം 2 ഉം ശരി","1 മാത്രം ശരി","2 മാത്രം ശരി","രണ്ടും തെറ്റ്","രണ്ട് വസ്തുതകളും SCERT-ൽ രേഖപ്പെടുത്തിയിട്ടുണ്ട്.",1],
+["Mixed / PSC Model","തെറ്റായ പ്രസ്താവന ഏത്?","1498 മുതൽ 1961 വരെ ഇന്ത്യ മുഴുവൻ പോർച്ചുഗീസുകാർ ഭരിച്ചു.","1599-ൽ ഉദയംപേരൂർ സൂനഹദോസ് നടന്നു.","1653-ൽ കൂനൻ കുരിശ് സത്യം നടന്നു.","1663-ൽ ഡച്ചുകാർ കൊച്ചി പിടിച്ചു.","463 വർഷം എന്നത് ഇന്ത്യയിലെ സാന്നിധ്യകാലമാണ്; ഇന്ത്യയുടെ മുഴുവൻ ഭരണകാലമല്ല.",23],
+["Mixed / PSC Model","താഴെ കൊടുത്തതിൽ ശരിയായ ജോഡി ഏത്?","കാർട്ടാസ് — കടൽ വ്യാപാര അനുമതിപത്രം","ഫത്ഹുൽ മുബീൻ — അൽമേഡയുടെ നയം","പദ്രാവോ — ഗോവയിലെ ഭരണകേന്ദ്രം","നീലജല നയം — കുഞ്ഞാലി III","Cartaz ഒരു sea pass ആണ്.",12],
+["Mixed / PSC Model","ശരിയായ ക്രമം തിരഞ്ഞെടുക്കുക: ചാലിയം കോട്ടയുടെ നിർമ്മാണം, പൊന്നാനി സന്ധി, ചാലിയം വിജയം.","1531, 1540, 1571","1540, 1531, 1571","1571, 1540, 1531","1531, 1571, 1540","കോട്ട നിർമ്മാണം 1531; സന്ധി 1540; കോട്ടയുടെ പതനം 1571.",15]
+];
+const $ = id => document.getElementById(id);
+const mix = array => { const a=[...array]; for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
+const questions = raw.map((r,i)=>({id:i,cat:r[0],stem:r[1],options:r.slice(2,6),reason:r[6],src:r[7],order:mix([0,1,2,3])}));
+const key="studyroom-portuguese-v1";
+let answers={};
+try {
+  const data=JSON.parse(localStorage.getItem(key)||"{}");
+  if(data && typeof data==="object" && !Array.isArray(data)) {
+    for (const q of questions) if(Number.isInteger(data[q.id]) && data[q.id]>=0 && data[q.id]<4) answers[q.id]=data[q.id];
+  }
+} catch{}
+let ids=questions.map(q=>q.id),cursor=0,storageOK=true;
+const allIds=questions.map(q=>q.id);
+const sections=[...document.querySelectorAll("section[data-nav]")];
+for (const s of sections) {
+  const label=s.dataset.nav;
+  if(s.id!=="quiz" && s.id!=="sources"){
+    const a=document.createElement("a");a.href="#"+s.id;a.textContent=label;$("sideLinks").append(a);
+  }
+  const o=document.createElement("option");o.value=s.id;o.textContent=label;$("jump").append(o);
+}
+$("jump").addEventListener("change",e=>document.getElementById(e.target.value).scrollIntoView({behavior:"smooth"}));
+if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>{
+    const current=entries.filter(e=>e.isIntersecting).sort((a,b)=>a.boundingClientRect.top-b.boundingClientRect.top)[0];
+    if(!current)return;
+    $("jump").value=current.target.id;
+    document.querySelectorAll("#sideLinks a").forEach(a=>a.classList.toggle("current",a.hash==="#"+current.target.id));
+  },{rootMargin:"-105px 0px -65% 0px",threshold:0});
+  sections.forEach(s=>observer.observe(s));
+}
+for(const cat of [...new Set(questions.map(q=>q.cat))]){const opt=document.createElement("option");opt.value=cat;opt.textContent=cat;$("category").append(opt);}
+function save(){
+  try{localStorage.setItem(key,JSON.stringify(answers));}catch{storageOK=false;}
+  $("quizStatus").textContent=storageOK?"ഉത്തരങ്ങൾ ഈ ബ്രൗസറിൽ സൂക്ഷിക്കുന്നു.":"ഈ ബ്രൗസറിൽ storage ലഭ്യമല്ല. ഉത്തരങ്ങൾ ഈ സെഷനിൽ മാത്രം നിലനിൽക്കും.";
+}
+function stats(){
+  const checked=Object.keys(answers).length;
+  const correct=Object.values(answers).filter(x=>x===0).length;
+  $("qTotal").textContent=questions.length;
+  $("qAnswered").textContent=checked;$("qCorrect").textContent=correct;$("qWrong").textContent=checked-correct;
+  const pct=Math.round(checked/questions.length*100);
+  $("progress").style.width=pct+"%";$("progress").parentElement.setAttribute("aria-valuenow",pct);
+  $("sideCount").textContent=checked+"/"+questions.length;
+}
+function filtered(){
+  const c=$("category").value,m=$("mode").value;
+  return allIds.filter(i=>(c==="all"||questions[i].cat===c)&&(m==="all"||(m==="unanswered"&&answers[i]===undefined)||(m==="wrong"&&answers[i]!==undefined&&answers[i]!==0)));
+}
+function applyFilter(){ids=filtered();cursor=0;render();}
+function make(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;}
+function render(){
+  stats();
+  const root=$("question");root.replaceChildren();$("qGrid").replaceChildren();
+  if(!ids.length){
+    root.append(make("p","qtitle","ഈ വിഭാഗത്തിൽ ചോദ്യങ്ങളില്ല."));
+    root.append(make("p","muted","Filter മാറ്റി മറ്റൊരു വിഭാഗം തിരഞ്ഞെടുക്കുക."));
+    $("prev").disabled=$("next").disabled=true;return;
+  }
+  cursor=Math.max(0,Math.min(cursor,ids.length-1));
+  const q=questions[ids[cursor]],selected=answers[q.id],done=selected!==undefined;
+  const meta=make("div","qmeta");meta.append(make("span","",`Question ${cursor+1} / ${ids.length}`),make("span","",q.cat));root.append(meta,make("h3","qtitle",q.stem));
+  const opts=make("div","options");
+  for (let pos=0;pos<q.order.length;pos++){
+    const opt=q.order[pos],btn=make("button","option");
+    btn.type="button";btn.disabled=done;
+    if(done){if(opt===0)btn.classList.add("right");else if(opt===selected)btn.classList.add("wrong");}
+    btn.append(make("span","letter",String.fromCharCode(65+pos)+"."),make("span","",q.options[opt]+(done&&opt===0?" ✓":done&&opt===selected?" ✕":"")));
+    btn.addEventListener("click",()=>{answers[q.id]=opt;save();render();});opts.append(btn);
+  }root.append(opts);
+  if(done){
+    const fb=make("div","feedback"+(selected!==0?" bad":""));
+    fb.append(make("strong","",selected===0?"ശരിയുത്തരം!":"ശരിയുത്തരം: "+q.options[0]),make("div","",q.reason));
+    const cite=make("a","cite","സ്രോതസ്സ് ["+q.src+"]");cite.href="#s"+q.src;fb.append(cite);
+    const retry=make("button","btn","വീണ്ടും ശ്രമിക്കുക");retry.style.marginTop="10px";retry.type="button";
+    retry.addEventListener("click",()=>{delete answers[q.id];save();render();});const retryWrap=make("div","");retryWrap.append(retry);fb.append(retryWrap);root.append(fb);
+  }
+  $("prev").disabled=cursor===0;$("next").disabled=cursor===ids.length-1;
+  for(let n=0;n<ids.length;n++){
+    const id=ids[n],ans=answers[id],chip=make("button","qchip"+(ans===undefined?"":ans===0?" is-right":" is-wrong")+(n===cursor?" is-current":""),String(n+1));
+    chip.type="button";chip.setAttribute("aria-label","Question "+(n+1)+(ans===undefined?", unanswered":ans===0?", correct":", incorrect"));
+    chip.addEventListener("click",()=>{cursor=n;render();$("question").scrollIntoView({block:"nearest"});});$("qGrid").append(chip);
+  }
+}
+$("category").addEventListener("change",applyFilter);$("mode").addEventListener("change",applyFilter);
+$("prev").addEventListener("click",()=>{if(cursor>0){cursor--;render();}});
+$("next").addEventListener("click",()=>{if(cursor<ids.length-1){cursor++;render();}});
+$("shuffle").addEventListener("click",()=>{ids=mix(filtered());questions.forEach(q=>q.order=mix([0,1,2,3]));cursor=0;render();});
+$("reset").addEventListener("click",()=>{if(Object.keys(answers).length&&!confirm("ഈ അധ്യായത്തിലെ എല്ലാ quiz ഉത്തരങ്ങളും മായ്ക്കണോ?"))return;answers={};save();$("mode").value="all";$("category").value="all";applyFilter();});
+save();render();
+</script>
+</body>
+</html>
